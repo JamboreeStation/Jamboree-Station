@@ -19,7 +19,12 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 
   ## Damage stats
 
-  Cookies take 3x less fire damage than Humans, do not take Asphyxiation (though they still breathe and are uncomfortable without oxygen), Bloodloss (though again, are uncomfortable without sugar) and Cold damage (though are slowed down by cold), but take 1.5x more Blunt damage and take a lot of Heat damage from being exposed to water externally.
+  Thanks to their anomalous sugar-based biology, Cookies have sugar instead of blood, and can restore blood by
+  eating candies and other sugary foods. Their organs are made of candy, and they don't need to eat or drink. They also take 30% less [color=red]Heat[/color] damage, 20% less [color=cornflowerblue]Shock[/color] damage and are immune to cold weather damage!
+  However, others might be tempted to butcher or eat their corpses for a source of delicious, sugary delight...
+
+  Cookies take more brute damage than other species in the form of 30% more [color=orange]Blunt[/color] damage and 20% more [color=orange]Slash[/color] and [color=orange]Piercing[/color] damage, as they're more fragile and more likely to crumble.
+  They are also injured when splashed with water, taking [color=orange]Blunt[/color] damage becoming soggy and limp.
 
  ## Cookie Naming Conventions
 
