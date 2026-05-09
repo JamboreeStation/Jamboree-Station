@@ -28,3 +28,12 @@
   speechVerbStrings:
   - chat-speech-verb-anomalocarid-stutter-1
   - chat-speech-verb-anomalocarid-stutter-2
+
+- type: speechVerb
+  id: Allulalo
+  name: chat-speech-verb-name-allulalo
+  speechVerbStrings:
+  - chat-speech-verb-allulalo-1
+  - chat-speech-verb-allulalo-2
+  - chat-speech-verb-allulalo-3
+  - chat-speech-verb-allulalo-4

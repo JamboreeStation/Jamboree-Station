@@ -32,6 +32,7 @@ namespace Content.Shared.Humanoid.Markings
         Groin, // Shitmed Change
         Wings, // For IPC wings porting from SimpleStation
         Tail,
+        Eyes, // Omu
         Overlay
     }
 
@@ -63,6 +64,7 @@ namespace Content.Shared.Humanoid.Markings
                 HumanoidVisualLayers.RFoot => MarkingCategories.RightFoot, // Goobstation
                 HumanoidVisualLayers.Wings => MarkingCategories.Wings, // Goobstation
                 HumanoidVisualLayers.Tail => MarkingCategories.Tail,
+                HumanoidVisualLayers.Eyes => MarkingCategories.Eyes, // Omu
                 _ => MarkingCategories.Overlay
             };
         }

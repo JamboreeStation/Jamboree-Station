@@ -27,6 +27,7 @@
   name: guide-entry-species
   text: "/ServerInfo/Guidebook/Mobs/Species.xml"
   children:
+    - Allulalo # Imp
     - Anomalocarid # imp
     - Arachnid
     - Avali # Starlight

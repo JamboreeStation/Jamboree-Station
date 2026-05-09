@@ -8,14 +8,15 @@ SPDX-License-Identifier: AGPL-3.0-or-later
   NanoTrasen employs a variety of sapient species.
 
   <Box>
+    <GuideEntityEmbed Entity="MobAllulalo" Caption="Allulalo"/> <!-- Imp -->
     <GuideEntityEmbed Entity="MobAnomalocarid" Caption="Anomalocarid"/> <!-- Impstation -->
     <GuideEntityEmbed Entity="MobArachnid" Caption="Arachnid"/>
     <GuideEntityEmbed Entity="MobAvali" Caption="Avali"/> <!-- Starlight -->
     <GuideEntityEmbed Entity="MobChitinid" Caption="Chitinid"/> <!-- Jamboree, doing this so it isn't being cut off -->
-    <GuideEntityEmbed Entity="MobDiona" Caption="Diona"/>
   </Box>
 
   <Box>
+    <GuideEntityEmbed Entity="MobDiona" Caption="Diona"/>
     <GuideEntityEmbed Entity="MobDwarf" Caption="Dwarf"/>
     <GuideEntityEmbed Entity="MobFelinid" Caption="Felinid"/>
     <GuideEntityEmbed Entity="MobFeroxi" Caption="Feroxi"/>

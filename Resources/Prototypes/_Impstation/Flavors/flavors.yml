@@ -31,3 +31,8 @@
   id: ants
   flavorType: Base
   description: flavor-base-ants
+
+- type: flavor
+  id: allulalo
+  flavorType: Complex
+  description: flavor-complex-allulalo
