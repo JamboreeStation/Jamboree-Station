@@ -474,6 +474,40 @@
       effects:
       - !type:SatiateThirst
         factor: 4
+        conditions:
+        - !type:MetabolizerTypeCondition
+          type:
+          - Allulalo #Jamboree/Omu
+          inverted: true
+      - !type:Drunk
+        boozePower: 10
+        conditions:
+        - !type:MetabolizerTypeCondition
+          type:
+          - Allulalo #Jamboree/Omu
+          inverted: false
+      - !type:Vomit
+        probability: 0.04
+        conditions:
+        - !type:ReagentCondition
+          reagent: Water
+          min: 12
+        - !type:MetabolizerTypeCondition
+          type:
+          - Allulalo #Jamboree/Omu
+          inverted: false
+      - !type:HealthChange
+        conditions:
+        - !type:ReagentCondition
+          reagent: Water
+          min: 15
+        - !type:MetabolizerTypeCondition
+          type:
+          - Allulalo #Jamboree/Omu
+          inverted: false
+        damage:
+          types:
+            Poison: 1
     Gas: # DeltaV - Feroxi get to breathe with this too!
       effects:
       - !type:HealthChange
