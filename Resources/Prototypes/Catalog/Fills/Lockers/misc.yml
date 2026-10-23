@@ -181,8 +181,12 @@
     children:
     - id: StrangePill
       prob: 0.15
-    - id: ClothingOuterArmorRU6B2Vest # Goobstation 
-      prob: 0.04
+    # Omu start -- we don't want more tider enrichment
+    #- id: ClothingOuterArmorRU6B2Vest # Goobstation
+    #  prob: 0.04
+    # Omu end
+    - id: CardBoxYinjiSol # Omu
+      prob: 0.08 # Omu
     # Tools
     - !type:NestedSelector
       tableId: MaintToolsTable
