@@ -187,6 +187,17 @@
   - FlowerWreath
   - Hairflower
   - Headphones
+  # jamboree, moving the drip
+  - DripHighHeels
+  - DripWehcellentCap
+  - DripSolidHeadband
+  - DripSombrero
+  - DripPoncho
+  - DripUshanka
+  - DripYakuzaCoat
+  - DripYakuzaOutfit
+  - DripYakuzaShoes
+  # jamboree, moving the drip
   - PlushieLizard
   - PlushieSpaceLizard
   - PlushieChoicesTadpole # gds
@@ -259,6 +270,8 @@
   - TapeRecorder
   - DrinkOniGourd
   # End DeltaV Additions
+  - DripBling #jamboree, moving drip
+  - Wristwatch #jamboree
   - FoodSnackLollypopWrapped # Goobstation
   - FoodSnackLollypopWrappedRainbow # Goobstation
   - FoodSnackLollypopWrappedCarp # Goobstation
@@ -765,7 +778,6 @@
   - CorpoHat #jamboree
   - BartenderHead
   - BartenderBowler
-  - SecretaryHead #DV
   - Bellhop #nyanotrasen
 
 - type: loadoutGroup
@@ -776,8 +788,6 @@
   - GreenJumpskirt #jamboree
   - ValetSuit #frontier
   - ValetSkirt #frontier
-  - SecretarySuit #DV
-  - SecretarySkirt #DV
   - WaiterSuit #DV
   - WaiterSkirt #DV
   - WorkVest #DV
@@ -2627,22 +2637,22 @@
   loadouts:
   - LoadoutSpeciesBreathToolSecurity
 
-- type: loadoutGroup # Jamboree
-  id: Drip
-  name: loadout-group-drip
-  minLimit: 0
-  maxLimit: 3
-  loadouts:
-  - DripHighHeels
-  - DripWehcellentCap
-  - DripBling
-  - DripSolidHeadband
-  - DripSombrero
-  - DripPoncho
-  - DripUshanka
-  - DripYakuzaCoat
-  - DripYakuzaOutfit
-  - DripYakuzaShoes
+#- type: loadoutGroup # Jamboree
+#  id: Drip
+#  name: loadout-group-drip
+#  minLimit: 0
+#  maxLimit: 3
+#  loadouts:
+#  - DripHighHeels
+#  - DripWehcellentCap
+#  - DripBling
+#  - DripSolidHeadband
+#  - DripSombrero
+#  - DripPoncho
+#  - DripUshanka
+#  - DripYakuzaCoat
+#  - DripYakuzaOutfit
+#  - DripYakuzaShoes
 
 - type: loadoutGroup
   id: CargoTechnicianID
