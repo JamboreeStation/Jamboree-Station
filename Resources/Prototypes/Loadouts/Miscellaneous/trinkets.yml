@@ -116,12 +116,14 @@
   storage:
     back:
     - ClothingHeadHatFlowerWreath
+  groupBy: "cosmetics" #jamboree
 
 - type: loadout
   id: Hairflower
   storage:
     back:
     - ClothingHeadHatHairflower
+  groupBy: "cosmetics" #jamboree
 
 # Headphones
 - type: loadout
@@ -129,6 +131,7 @@
   storage:
     back:
     - ClothingMultipleHeadphones
+  groupBy: "cosmetics" #jamboree
 
 # Toys
 - type: loadout
@@ -136,12 +139,14 @@
   storage:
     back:
     - PlushieLizard
+  groupBy: "plushies" #jamboree
 
 - type: loadout
   id: PlushieSpaceLizard
   storage:
     back:
     - PlushieSpaceLizard
+  groupBy: "plushies" #jamboree
 
 - type: loadout
   id: ThreeCandles
@@ -528,6 +533,7 @@
   storage:
     back:
     - HandLabeler
+  groupBy: "folders" #jamboree
 
 - type: loadout
   id: RubberDuck

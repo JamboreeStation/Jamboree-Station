@@ -61924,7 +61924,7 @@ path = [
     "_Goobstation/Clothing/Uniforms/Jumpskirt/RND/rnd.rsi/icon.png",
 ]
 precedence = "closest"
-SPDX-FileCopyrightText = "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/c838ba21dae97db345e0113f99596decd1d66039. In hand sprite scaled down by potato1234_x, monkey derivative made by brainfood1183 (github) for ss14, resprited from https://github.com/space-syndicate/space-station-14/commit/ea49d33ef6875a9cac4a328dc24d39771d61debd by Deenkaide (github)"
+SPDX-FileCopyrightText = "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/c838ba21dae97db345e0113f99596decd1d66039. In hand sprite scaled down by potato1234_x, monkey derivative made by brainfood1183 (github) for ss14, resprited from https://github.com/space-syndicate/space-station-14/commit/ea49d33ef6875a9cac4a328dc24d39771d61debd by Deenkaide (github), tie recolored by Bibble for Jamboree"
 SPDX-License-Identifier = "CC-BY-SA-3.0"
 
 # Metadata provenance: https://github.com/JamboreeStation/Jamboree-Station/blob/9b11a6589eb16cefee31b0db8e31134f0e37d7b9/Resources/Textures/_Goobstation/Clothing/Uniforms/Jumpskirt/RND/rndturtle.rsi/meta.json
@@ -63021,7 +63021,7 @@ path = [
     "_Goobstation/Clothing/Uniforms/Jumpsuit/RND/rnd.rsi/icon.png",
 ]
 precedence = "closest"
-SPDX-FileCopyrightText = "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/c838ba21dae97db345e0113f99596decd1d66039. In hand sprite scaled down by potato1234_x, monkey made by brainfood1183 (github) for ss14, reptilian made by kuro(388673708753027083), resprited from https://github.com/space-syndicate/space-station-14/commit/ea49d33ef6875a9cac4a328dc24d39771d61debd by Deenkaide (github)"
+SPDX-FileCopyrightText = "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/c838ba21dae97db345e0113f99596decd1d66039. In hand sprite scaled down by potato1234_x, monkey made by brainfood1183 (github) for ss14, reptilian made by kuro(388673708753027083), resprited from https://github.com/space-syndicate/space-station-14/commit/ea49d33ef6875a9cac4a328dc24d39771d61debd by Deenkaide (github), tie recolored by Bibble for Jamboree"
 SPDX-License-Identifier = "CC-BY-SA-3.0"
 
 # Metadata provenance: https://github.com/JamboreeStation/Jamboree-Station/blob/9b11a6589eb16cefee31b0db8e31134f0e37d7b9/Resources/Textures/_Goobstation/Clothing/Uniforms/Jumpsuit/RND/rndturtle.rsi/meta.json
