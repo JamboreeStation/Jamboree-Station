@@ -32,7 +32,7 @@
 - type: entity
   parent: ClothingOuterStorageBase
   id: ClothingOuterCoatNavalCoat
-  name: Naval Coat
+  name: naval coat
   description: A thick naval coat with gold trimming for formal occasions.
   components:
   - type: Sprite
