@@ -112,6 +112,7 @@
 #
 # SPDX-License-Identifier: AGPL-3.0-or-later
 
+# All lobby arts that are #'d out are #'d out on purpose. #Jamboree
 
 - type: lobbyBackground
   id: cqcm
@@ -155,11 +156,11 @@
   name: Space Dragon
   artist: asardonicsailor
 
-- type: lobbyBackground
-  id: medbayexperience
-  background: /Textures/LobbyScreens/medbayexperience.webp
-  name: Medbay Experience
-  artist: bloomyex
+#- type: lobbyBackground
+#  id: medbayexperience
+#  background: /Textures/LobbyScreens/medbayexperience.webp
+#  name: Medbay Experience
+#  artist: bloomyex
 
 - type: lobbyBackground
   id: fuckyoudeath
@@ -269,17 +270,17 @@
   name: I Want to Get Off Mr. Honker's Wild Ride
   artist: onetruehudson
 
-- type: lobbyBackground
-  id: AnythingButYourJob
-  background: /Textures/LobbyScreens/AnythingButYourJob.webp
-  name: Anything But Your Actual Job
-  artist: orangealligator
+#- type: lobbyBackground
+#  id: AnythingButYourJob
+#  background: /Textures/LobbyScreens/AnythingButYourJob.webp
+#  name: Anything But Your Actual Job
+#  artist: orangealligator
 
-- type: lobbyBackground
-  id: TooManyCooks
-  background: /Textures/LobbyScreens/TooManyCooks.webp
-  name: Too Many Cooks
-  artist: orangealligator
+#- type: lobbyBackground
+#  id: TooManyCooks
+#  background: /Textures/LobbyScreens/TooManyCooks.webp
+#  name: Too Many Cooks
+#  artist: orangealligator
 
 - type: lobbyBackground
   id: Anyone_know_what_blew_up
@@ -287,17 +288,17 @@
   name: Does Anyone Know What Blew Up?
   artist: orchard.
 
-- type: lobbyBackground
-  id: PunPunWasTheEnemyAllAlong
-  background: /Textures/LobbyScreens/PunPunWasTheEnemyAllAlong.webp
-  name: Pun Pun Was The Enemy All Along
-  artist: orchard.
+#- type: lobbyBackground
+#  id: PunPunWasTheEnemyAllAlong
+#  background: /Textures/LobbyScreens/PunPunWasTheEnemyAllAlong.webp
+#  name: Pun Pun Was The Enemy All Along
+#  artist: orchard.
 
-- type: lobbyBackground
-  id: CriminallyUnderpaidBabysitter
-  background: /Textures/LobbyScreens/CriminallyUnderpaidBabysitter.webp
-  name: Criminally Underpaid Babysitter
-  artist: orchard.
+#- type: lobbyBackground
+#  id: CriminallyUnderpaidBabysitter
+#  background: /Textures/LobbyScreens/CriminallyUnderpaidBabysitter.webp
+#  name: Criminally Underpaid Babysitter
+#  artist: orchard.
 
 - type: lobbyBackground
   id: FleshHereticMoneyGang
@@ -311,17 +312,17 @@
   name: Normal Nanotrasen Moment
   artist: pistos2225
 
-- type: lobbyBackground
-  id: Memories
-  background: /Textures/LobbyScreens/Memories.webp
-  name: Memories
-  artist: redmon2225
+#- type: lobbyBackground
+#  id: Memories
+#  background: /Textures/LobbyScreens/Memories.webp
+#  name: Memories
+#  artist: redmon2225
 
-- type: lobbyBackground
-  id: Standoff
-  background: /Textures/LobbyScreens/Standoff.webp
-  name: Standoff
-  artist: rtx420
+#- type: lobbyBackground
+#  id: Standoff
+#  background: /Textures/LobbyScreens/Standoff.webp
+#  name: Standoff
+#  artist: rtx420
 
 #- type: lobbyBackground
 #  id: ThreeBrizbyMoon
@@ -467,6 +468,8 @@
   name: Nanotrasen wants YOU.
   artist: thebiggestbruh
 
+# Jamboree below
+
 - type: lobbyBackground
   id: perfect-trap
   background: /Textures/LobbyScreens/clowntown.webp
@@ -490,3 +493,15 @@
   background: /Textures/LobbyScreens/notthepleeb.webp
   name: Not the Pleeb
   artist: YoruMidnight
+
+- type: lobbyBackground
+  id: borgs-funniest-videos
+  background: /Textures/LobbyScreens/borgsfunniestvideos.webp
+  name: Borg's Funniest Videos
+  artist: Bibble
+
+- type: lobbyBackground
+  id: fentanyl-failure
+  background: /Textures/LobbyScreens/fentanylfailure.webp
+  name: Fentanyl Failure
+  artist: justasillyfella

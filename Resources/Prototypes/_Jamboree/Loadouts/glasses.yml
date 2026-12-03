@@ -3,13 +3,6 @@
 # SPDX-FileCopyrightText: 2025 JamboreeBot <JamboreeBot@proton.me>
 #
 # SPDX-License-Identifier: AGPL-3.0-or-later
-
-- type: loadout
-  id: DripHighHeels
-  storage:
-    back:
-    - ClothingShoesHighheelBoots
-
 - type: loadout
   id: DripGigaGar
   equipment:
@@ -42,57 +35,3 @@
       !type:RoleTimeRequirement
       role: JobSalvageSpecialist
       time: 36000 #10 hours of adventuring.
-
-- type: loadout
-  id: DripBling
-  storage:
-    back:
-    - ClothingNeckBling
-
-- type: loadout
-  id: DripSolidHeadband
-  storage:
-    back:
-    - ClothingHeadHatSolidHeadband
-
-- type: loadout
-  id: DripSombrero
-  storage:
-    back:
-    - ClothingHeadHatSombrero
-
-- type: loadout
-  id: DripPoncho
-  storage:
-    back:
-    - ClothingOuterPoncho
-
-- type: loadout
-  id: DripUshanka
-  storage:
-    back:
-    - ClothingHeadHatUshanka
-
-- type: loadout
-  id: DripWehcellentCap
-  storage:
-    back:
-    - ClothingHeadWehcellentCap
-
-- type: loadout
-  id: DripYakuzaCoat
-  storage:
-    back:
-    - ClothingOuterDameDane
-
-- type: loadout
-  id: DripYakuzaOutfit
-  storage:
-    back:
-    - ClothingUniformJumpsuitDameDane
-
-- type: loadout
-  id: DripYakuzaShoes
-  storage:
-    back:
-    - ClothingShoesDameDane

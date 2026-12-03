@@ -107,7 +107,7 @@
   - Trinkets
   - NanotrasenRepresentativeJobTrinkets
   - Animals
-  - Drip # Jamboree
+#  - Drip # Jamboree
   - GroupSpeciesBreathTool
   - Survival
   - NanotrasenRepresentativeGloves
@@ -131,7 +131,7 @@
   - Animals
   - GroupSpeciesBreathTool
   - SurvivalSecurity
-  - Drip # Jamboree
+#  - Drip # Jamboree
   # Goobstation - EE Plasmeme Change.
   - BlueshieldOfficerEnvirohelm
   - BlueshieldOfficerEnvirosuit
@@ -154,7 +154,7 @@
   - Animals
   - GroupSpeciesBreathTool
   - Survival
-  - Drip # Jamboree
+#  - Drip # Jamboree
   # Goobstation - EE Plasmeme Change.
   - CentComOfficerEnvirohelm
   - CentComOfficerEnvirosuit
@@ -183,7 +183,7 @@
   - Animals # Jamboree, parity with other roles
   - Survival
   - Trinkets
-  - Drip # Jamboree
+#  - Drip # Jamboree
   - GroupSpeciesBreathTool
   # Plasmaman
   - ScientistEnvirohelm
@@ -207,7 +207,7 @@
   - BrigmedicJobTrinkets
   - Animals
   - SecurityStar
-  - Drip # Jamboree
+#  - Drip # Jamboree
   - GroupSpeciesBreathToolSecurity
   # Goobstation - EE Plasmeme Change.
   - BrigmedicEnvirohelm
@@ -223,7 +223,7 @@
   - Survival
   - Trinkets
   - Animals
-  - Drip # Jamboree
+#  - Drip # Jamboree
   - GroupSpeciesBreathTool
   - Glasses
   - GroupTankHarness
@@ -279,7 +279,7 @@
    - SurvivalMedical
    - Trinkets
    - Animals # Jamboree, parity with other roles
-   - Drip # Jamboree
+ #  - Drip # Jamboree
    - GroupSpeciesBreathToolMedical
    - VirologyEnvirohelm
    - VirologyEnvirosuit

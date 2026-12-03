@@ -5,24 +5,28 @@
   storage:
     back:
     - GoldRing
+  groupBy: "jewelry" #jamboree
 
 - type: loadout
   id: SilverRing
   storage:
     back:
     - SilverRing
+  groupBy: "jewelry" #jamboree
 
 - type: loadout
   id: WhiteCane
   storage:
     back:
     - WhiteCane
+  groupBy: "canes" #Jamboree
 
 - type: loadout
   id: TapeRecorder
   storage:
     back:
     - TapeRecorderFilled
+  groupBy: "doodads" #jamboree
 
 - type: loadout
   id: DrinkOniGourd
@@ -33,3 +37,4 @@
   storage:
     back:
     - DrinkOniGourd
+  groupBy: "doodads" #jamboree

@@ -13,7 +13,7 @@
   id: FacepaintClown
   bodyPart: Head
   markingCategory: Head
-  speciesRestriction: [Arachnid, Dwarf, Felinid, Goblin, Harpy, Human, Moth, Oni, Sheleg, SlimePerson]
+  speciesRestriction: [Dwarf, Felinid, Goblin, Harpy, Human, Moth, Oni, Sheleg, SlimePerson]
   forcedColoring: true
   coloring:
     default:
@@ -28,7 +28,7 @@
   id: FacepaintClownMinimal
   bodyPart: Head
   markingCategory: Head
-  speciesRestriction: [Arachnid, Dwarf, Felinid, Goblin, Harpy, Human, Moth, Oni, Sheleg, SlimePerson]
+  speciesRestriction: [Dwarf, Felinid, Goblin, Harpy, Human, Moth, Oni, Sheleg, SlimePerson]
   forcedColoring: true
   coloring:
     default:
@@ -43,7 +43,7 @@
   id: FacepaintClownSad
   bodyPart: Head
   markingCategory: Head
-  speciesRestriction: [Arachnid, Dwarf, Felinid, Goblin, Harpy, Human, Moth, Oni, Sheleg, SlimePerson]
+  speciesRestriction: [Dwarf, Felinid, Goblin, Harpy, Human, Moth, Oni, Sheleg, SlimePerson]
   forcedColoring: true
   coloring:
     default:
@@ -58,7 +58,7 @@
   id: FacepaintClownSerious
   bodyPart: Head
   markingCategory: Head
-  speciesRestriction: [Arachnid, Dwarf, Felinid, Goblin, Harpy, Human, Moth, Oni, Sheleg, SlimePerson]
+  speciesRestriction: [Dwarf, Felinid, Goblin, Harpy, Human, Moth, Oni, Sheleg, SlimePerson]
   forcedColoring: true
   coloring:
     default:
@@ -73,7 +73,7 @@
   id: FacepaintClownSmug
   bodyPart: Head
   markingCategory: Head
-  speciesRestriction: [Arachnid, Dwarf, Felinid, Goblin, Harpy, Human, Moth, Oni, Sheleg, SlimePerson]
+  speciesRestriction: [Dwarf, Felinid, Goblin, Harpy, Human, Moth, Oni, Sheleg, SlimePerson]
   forcedColoring: true
   coloring:
     default:
@@ -88,7 +88,7 @@
   id: FacepaintMime
   bodyPart: Head
   markingCategory: Head
-  speciesRestriction: [Arachnid, Dwarf, Felinid, Goblin, Harpy, Human, Moth, Oni, Sheleg, SlimePerson]
+  speciesRestriction: [Dwarf, Felinid, Goblin, Harpy, Human, Moth, Oni, Sheleg, SlimePerson]
   forcedColoring: true
   coloring:
     default:
@@ -103,7 +103,7 @@
   id: FacepaintMimeBlush
   bodyPart: Head
   markingCategory: Head
-  speciesRestriction: [Arachnid, Dwarf, Felinid, Goblin, Harpy, Human, Moth, Oni, Sheleg, SlimePerson]
+  speciesRestriction: [Dwarf, Felinid, Goblin, Harpy, Human, Moth, Oni, Sheleg, SlimePerson]
   forcedColoring: true
   coloring:
     default:
@@ -118,7 +118,7 @@
   id: FacepaintMimeOdd
   bodyPart: Head
   markingCategory: Head
-  speciesRestriction: [Arachnid, Dwarf, Felinid, Goblin, Harpy, Human, Moth, Oni, Sheleg, SlimePerson]
+  speciesRestriction: [Dwarf, Felinid, Goblin, Harpy, Human, Moth, Oni, Sheleg, SlimePerson]
   forcedColoring: true
   coloring:
     default:
@@ -133,7 +133,7 @@
   id: FacepaintMimeSad
   bodyPart: Head
   markingCategory: Head
-  speciesRestriction: [Arachnid, Dwarf, Felinid, Goblin, Harpy, Human, Moth, Oni, Sheleg, SlimePerson]
+  speciesRestriction: [Dwarf, Felinid, Goblin, Harpy, Human, Moth, Oni, Sheleg, SlimePerson]
   forcedColoring: true
   coloring:
     default:
@@ -148,7 +148,7 @@
   id: FacepaintMimeSerious
   bodyPart: Head
   markingCategory: Head
-  speciesRestriction: [Arachnid, Dwarf, Felinid, Goblin, Harpy, Human, Moth, Oni, Sheleg, SlimePerson]
+  speciesRestriction: [Dwarf, Felinid, Goblin, Harpy, Human, Moth, Oni, Sheleg, SlimePerson]
   forcedColoring: true
   coloring:
     default:
@@ -163,7 +163,7 @@
   id: FacepaintWhite
   bodyPart: Head
   markingCategory: Head
-  speciesRestriction: [Arachnid, Dwarf, Felinid, Goblin, Harpy, Human, Moth, Oni, Sheleg, SlimePerson]
+  speciesRestriction: [Dwarf, Felinid, Goblin, Harpy, Human, Moth, Oni, Sheleg, SlimePerson]
   forcedColoring: true
   coloring:
     default:
@@ -385,7 +385,7 @@
         color: "#FFFFFF"
   sprites:
   - sprite: _NF/Mobs/Customization/facepaints/vulpkanin.rsi
-    state: facepaint_clown_serious    
+    state: facepaint_clown_serious
 
 - type: marking
   id: FacepaintClownSmugVulpkanin
@@ -497,7 +497,7 @@
   id: FacepaintBlushHead
   bodyPart: Head
   markingCategory: Head
-  speciesRestriction: [Arachnid, Dwarf, Felinid, Goblin, Harpy, Human, Moth, Oni, Sheleg, SlimePerson]
+  speciesRestriction: [Dwarf, Felinid, Goblin, Harpy, Human, Moth, Oni, Sheleg, SlimePerson]
   sprites:
   - sprite: _NF/Mobs/Customization/facepaints/shared.rsi
     state: facepaint_blush
@@ -506,7 +506,7 @@
   id: FacepaintEyebrowsHead
   bodyPart: Head
   markingCategory: Head
-  speciesRestriction: [Arachnid, Dwarf, Felinid, Goblin, Harpy, Human, Moth, Oni, Sheleg, SlimePerson]
+  speciesRestriction: [Dwarf, Felinid, Goblin, Harpy, Human, Moth, Oni, Sheleg, SlimePerson]
   sprites:
   - sprite: _NF/Mobs/Customization/facepaints/shared.rsi
     state: facepaint_eyebrows
@@ -515,7 +515,7 @@
   id: FacepaintLipstickHead
   bodyPart: Head
   markingCategory: Head
-  speciesRestriction: [Arachnid, Dwarf, Felinid, Goblin, Harpy, Human, Moth, Oni, Sheleg, SlimePerson]
+  speciesRestriction: [Dwarf, Felinid, Goblin, Harpy, Human, Moth, Oni, Sheleg, SlimePerson]
   sprites:
   - sprite: _NF/Mobs/Customization/facepaints/shared.rsi
     state: facepaint_lipstick

@@ -40,6 +40,7 @@
   storage:
     back:
     - PersonalAI
+  groupBy: "PAI" #jamboree
 
 - type: loadout
   id: GoldenPersonalAI
@@ -52,6 +53,7 @@
   storage:
     back:
     - GoldenPersonalAI
+  groupBy: "PAI" #jamboree
 
 # Cheap Sunglasses
 - type: loadout

@@ -53890,7 +53890,7 @@ path = [
     "_EinsteinEngines/Clothing/Head/Envirohelms/atmos.rsi/on-equipped-HELMET.png",
 ]
 precedence = "closest"
-SPDX-FileCopyrightText = "Taken from TG station at commit https://github.com/tgstation/tgstation/commit/a3849062b8756e3c2176fa0b9bd80aef9facc3ef and modified by Skubman"
+SPDX-FileCopyrightText = "Taken from TG station at commit https://github.com/tgstation/tgstation/commit/a3849062b8756e3c2176fa0b9bd80aef9facc3ef and modified by Skubman, equipped sprites modified by Bibble for Jamboree"
 SPDX-License-Identifier = "CC-BY-SA-3.0"
 
 # Metadata provenance: https://github.com/JamboreeStation/Jamboree-Station/blob/9b11a6589eb16cefee31b0db8e31134f0e37d7b9/Resources/Textures/_EinsteinEngines/Clothing/Head/Envirohelms/boxer.rsi/meta.json
@@ -53902,7 +53902,7 @@ path = [
     "_EinsteinEngines/Clothing/Head/Envirohelms/boxer.rsi/on-equipped-HELMET.png",
 ]
 precedence = "closest"
-SPDX-FileCopyrightText = "Taken from TG station at commit https://github.com/tgstation/tgstation/commit/a3849062b8756e3c2176fa0b9bd80aef9facc3ef and modified by Skubman for Space Station 14"
+SPDX-FileCopyrightText = "Taken from TG station at commit https://github.com/tgstation/tgstation/commit/a3849062b8756e3c2176fa0b9bd80aef9facc3ef and modified by Skubman for Space Station 14, equipped sprites modified by Bibble for Jamboree"
 SPDX-License-Identifier = "CC-BY-SA-3.0"
 
 # Metadata provenance: https://github.com/JamboreeStation/Jamboree-Station/blob/9b11a6589eb16cefee31b0db8e31134f0e37d7b9/Resources/Textures/_EinsteinEngines/Clothing/Head/Envirohelms/captain.rsi/meta.json
@@ -53914,7 +53914,7 @@ path = [
     "_EinsteinEngines/Clothing/Head/Envirohelms/captain.rsi/on-equipped-HELMET.png",
 ]
 precedence = "closest"
-SPDX-FileCopyrightText = "Taken from TG station at commit https://github.com/tgstation/tgstation/commit/a3849062b8756e3c2176fa0b9bd80aef9facc3ef and modified by Skubman for Space Station 14, modified by Bibble for jamboree"
+SPDX-FileCopyrightText = "Taken from TG station at commit https://github.com/tgstation/tgstation/commit/a3849062b8756e3c2176fa0b9bd80aef9facc3ef and modified by Skubman for Space Station 14,, equipped sprites modified by Bibble for Jamboree"
 SPDX-License-Identifier = "CC-BY-SA-3.0"
 
 # Metadata provenance: https://github.com/JamboreeStation/Jamboree-Station/blob/9b11a6589eb16cefee31b0db8e31134f0e37d7b9/Resources/Textures/_EinsteinEngines/Clothing/Head/Envirohelms/cargo.rsi/meta.json
@@ -53926,7 +53926,7 @@ path = [
     "_EinsteinEngines/Clothing/Head/Envirohelms/cargo.rsi/on-equipped-HELMET.png",
 ]
 precedence = "closest"
-SPDX-FileCopyrightText = "Taken from TG station at commit https://github.com/tgstation/tgstation/commit/a3849062b8756e3c2176fa0b9bd80aef9facc3ef and modified by Skubman"
+SPDX-FileCopyrightText = "Taken from TG station at commit https://github.com/tgstation/tgstation/commit/a3849062b8756e3c2176fa0b9bd80aef9facc3ef and modified by Skubman, equipped sprites modified by Bibble for Jamboree"
 SPDX-License-Identifier = "CC-BY-SA-3.0"
 
 # Metadata provenance: https://github.com/JamboreeStation/Jamboree-Station/blob/9b11a6589eb16cefee31b0db8e31134f0e37d7b9/Resources/Textures/_EinsteinEngines/Clothing/Head/Envirohelms/ce.rsi/meta.json
@@ -53938,7 +53938,7 @@ path = [
     "_EinsteinEngines/Clothing/Head/Envirohelms/ce.rsi/on-equipped-HELMET.png",
 ]
 precedence = "closest"
-SPDX-FileCopyrightText = "Taken from TG station at commit https://github.com/tgstation/tgstation/commit/a3849062b8756e3c2176fa0b9bd80aef9facc3ef and modified by Skubman"
+SPDX-FileCopyrightText = "Taken from TG station at commit https://github.com/tgstation/tgstation/commit/a3849062b8756e3c2176fa0b9bd80aef9facc3ef and modified by Skubman, equipped sprites modified by Bibble for Jamboree"
 SPDX-License-Identifier = "CC-BY-SA-3.0"
 
 # Metadata provenance: https://github.com/JamboreeStation/Jamboree-Station/blob/9b11a6589eb16cefee31b0db8e31134f0e37d7b9/Resources/Textures/_EinsteinEngines/Clothing/Head/Envirohelms/centcom_agent.rsi/meta.json
@@ -53950,7 +53950,7 @@ path = [
     "_EinsteinEngines/Clothing/Head/Envirohelms/centcom_agent.rsi/on-equipped-HELMET.png",
 ]
 precedence = "closest"
-SPDX-FileCopyrightText = "Taken from TG station at commit https://github.com/tgstation/tgstation/commit/a3849062b8756e3c2176fa0b9bd80aef9facc3ef and modified by Skubman"
+SPDX-FileCopyrightText = "Taken from TG station at commit https://github.com/tgstation/tgstation/commit/a3849062b8756e3c2176fa0b9bd80aef9facc3ef and modified by Skubman, equipped sprites modified by Bibble for Jamboree"
 SPDX-License-Identifier = "CC-BY-SA-3.0"
 
 # Metadata provenance: https://github.com/JamboreeStation/Jamboree-Station/blob/9b11a6589eb16cefee31b0db8e31134f0e37d7b9/Resources/Textures/_EinsteinEngines/Clothing/Head/Envirohelms/centcom_officer.rsi/meta.json
@@ -53962,7 +53962,7 @@ path = [
     "_EinsteinEngines/Clothing/Head/Envirohelms/centcom_officer.rsi/on-equipped-HELMET.png",
 ]
 precedence = "closest"
-SPDX-FileCopyrightText = "Taken from TG station at commit https://github.com/tgstation/tgstation/commit/a3849062b8756e3c2176fa0b9bd80aef9facc3ef and modified by Skubman"
+SPDX-FileCopyrightText = "Taken from TG station at commit https://github.com/tgstation/tgstation/commit/a3849062b8756e3c2176fa0b9bd80aef9facc3ef and modified by Skubman, equipped sprites modified by Bibble for Jamboree"
 SPDX-License-Identifier = "CC-BY-SA-3.0"
 
 # Metadata provenance: https://github.com/JamboreeStation/Jamboree-Station/blob/9b11a6589eb16cefee31b0db8e31134f0e37d7b9/Resources/Textures/_EinsteinEngines/Clothing/Head/Envirohelms/centcom_official.rsi/meta.json
@@ -53974,7 +53974,7 @@ path = [
     "_EinsteinEngines/Clothing/Head/Envirohelms/centcom_official.rsi/on-equipped-HELMET.png",
 ]
 precedence = "closest"
-SPDX-FileCopyrightText = "Taken from TG station at commit https://github.com/tgstation/tgstation/commit/a3849062b8756e3c2176fa0b9bd80aef9facc3ef and modified by Skubman"
+SPDX-FileCopyrightText = "Taken from TG station at commit https://github.com/tgstation/tgstation/commit/a3849062b8756e3c2176fa0b9bd80aef9facc3ef and modified by Skubman, equipped sprites modified by Bibble for Jamboree"
 SPDX-License-Identifier = "CC-BY-SA-3.0"
 
 # Metadata provenance: https://github.com/JamboreeStation/Jamboree-Station/blob/9b11a6589eb16cefee31b0db8e31134f0e37d7b9/Resources/Textures/_EinsteinEngines/Clothing/Head/Envirohelms/chaplain.rsi/meta.json
@@ -53986,7 +53986,7 @@ path = [
     "_EinsteinEngines/Clothing/Head/Envirohelms/chaplain.rsi/on-equipped-HELMET.png",
 ]
 precedence = "closest"
-SPDX-FileCopyrightText = "Taken from TG station at commit https://github.com/tgstation/tgstation/commit/a3849062b8756e3c2176fa0b9bd80aef9facc3ef and modified by Skubman"
+SPDX-FileCopyrightText = "Taken from TG station at commit https://github.com/tgstation/tgstation/commit/a3849062b8756e3c2176fa0b9bd80aef9facc3ef and modified by Skubman, equipped sprites modified by Bibble for Jamboree"
 SPDX-License-Identifier = "CC-BY-SA-3.0"
 
 # Metadata provenance: https://github.com/JamboreeStation/Jamboree-Station/blob/9b11a6589eb16cefee31b0db8e31134f0e37d7b9/Resources/Textures/_EinsteinEngines/Clothing/Head/Envirohelms/chemist.rsi/meta.json
@@ -53998,7 +53998,7 @@ path = [
     "_EinsteinEngines/Clothing/Head/Envirohelms/chemist.rsi/on-equipped-HELMET.png",
 ]
 precedence = "closest"
-SPDX-FileCopyrightText = "Taken from TG station at commit https://github.com/tgstation/tgstation/commit/a3849062b8756e3c2176fa0b9bd80aef9facc3ef and modified by Skubman"
+SPDX-FileCopyrightText = "Taken from TG station at commit https://github.com/tgstation/tgstation/commit/a3849062b8756e3c2176fa0b9bd80aef9facc3ef and modified by Skubma, equipped sprites modified by Bibble for Jamboreen"
 SPDX-License-Identifier = "CC-BY-SA-3.0"
 
 # Metadata provenance: https://github.com/JamboreeStation/Jamboree-Station/blob/9b11a6589eb16cefee31b0db8e31134f0e37d7b9/Resources/Textures/_EinsteinEngines/Clothing/Head/Envirohelms/clown.rsi/meta.json
@@ -54010,7 +54010,7 @@ path = [
     "_EinsteinEngines/Clothing/Head/Envirohelms/clown.rsi/on-equipped-HELMET.png",
 ]
 precedence = "closest"
-SPDX-FileCopyrightText = "Taken from TG station at commit https://github.com/tgstation/tgstation/commit/a3849062b8756e3c2176fa0b9bd80aef9facc3ef and modified by Skubman"
+SPDX-FileCopyrightText = "Taken from TG station at commit https://github.com/tgstation/tgstation/commit/a3849062b8756e3c2176fa0b9bd80aef9facc3ef and modified by Skubman, equipped sprites modified by Bibble for Jamboree"
 SPDX-License-Identifier = "CC-BY-SA-3.0"
 
 # Metadata provenance: https://github.com/JamboreeStation/Jamboree-Station/blob/9b11a6589eb16cefee31b0db8e31134f0e37d7b9/Resources/Textures/_EinsteinEngines/Clothing/Head/Envirohelms/cmo.rsi/meta.json
@@ -54022,7 +54022,7 @@ path = [
     "_EinsteinEngines/Clothing/Head/Envirohelms/cmo.rsi/on-equipped-HELMET.png",
 ]
 precedence = "closest"
-SPDX-FileCopyrightText = "Taken from TG station at commit https://github.com/tgstation/tgstation/commit/a3849062b8756e3c2176fa0b9bd80aef9facc3ef and modified by Skubman"
+SPDX-FileCopyrightText = "Taken from TG station at commit https://github.com/tgstation/tgstation/commit/a3849062b8756e3c2176fa0b9bd80aef9facc3ef and modified by Skubman, equipped sprites modified by Bibble for Jamboree"
 SPDX-License-Identifier = "CC-BY-SA-3.0"
 
 # Metadata provenance: https://github.com/JamboreeStation/Jamboree-Station/blob/9b11a6589eb16cefee31b0db8e31134f0e37d7b9/Resources/Textures/_EinsteinEngines/Clothing/Head/Envirohelms/coroner.rsi/meta.json
@@ -54034,7 +54034,7 @@ path = [
     "_EinsteinEngines/Clothing/Head/Envirohelms/coroner.rsi/on-equipped-HELMET.png",
 ]
 precedence = "closest"
-SPDX-FileCopyrightText = "Taken from TG station at commit https://github.com/tgstation/tgstation/commit/a3849062b8756e3c2176fa0b9bd80aef9facc3ef and modified by Skubman"
+SPDX-FileCopyrightText = "Taken from TG station at commit https://github.com/tgstation/tgstation/commit/a3849062b8756e3c2176fa0b9bd80aef9facc3ef and modified by Skubman, equipped sprites modified by Bibble for Jamboree"
 SPDX-License-Identifier = "CC-BY-SA-3.0"
 
 # Metadata provenance: https://github.com/JamboreeStation/Jamboree-Station/blob/9b11a6589eb16cefee31b0db8e31134f0e37d7b9/Resources/Textures/_EinsteinEngines/Clothing/Head/Envirohelms/custom.rsi/meta.json
@@ -54066,7 +54066,7 @@ path = [
     "_EinsteinEngines/Clothing/Head/Envirohelms/custom.rsi/visor-inhand-right.png",
 ]
 precedence = "closest"
-SPDX-FileCopyrightText = "Taken from TG station at commit https://github.com/tgstation/tgstation/commit/a3849062b8756e3c2176fa0b9bd80aef9facc3ef modified by Skubman for Space Station 14"
+SPDX-FileCopyrightText = "Taken from TG station at commit https://github.com/tgstation/tgstation/commit/a3849062b8756e3c2176fa0b9bd80aef9facc3ef modified by Skubman for Space Station 14, equipped sprites modified by Bibble for Jamboree"
 SPDX-License-Identifier = "CC-BY-SA-3.0"
 
 # Metadata provenance: https://github.com/JamboreeStation/Jamboree-Station/blob/9b11a6589eb16cefee31b0db8e31134f0e37d7b9/Resources/Textures/_EinsteinEngines/Clothing/Head/Envirohelms/engineering.rsi/meta.json
@@ -54078,7 +54078,7 @@ path = [
     "_EinsteinEngines/Clothing/Head/Envirohelms/engineering.rsi/on-equipped-HELMET.png",
 ]
 precedence = "closest"
-SPDX-FileCopyrightText = "Taken from TG station at commit https://github.com/tgstation/tgstation/commit/a3849062b8756e3c2176fa0b9bd80aef9facc3ef and modified by Skubman"
+SPDX-FileCopyrightText = "Taken from TG station at commit https://github.com/tgstation/tgstation/commit/a3849062b8756e3c2176fa0b9bd80aef9facc3ef and modified by Skubman, equipped sprites modified by Bibble for Jamboree"
 SPDX-License-Identifier = "CC-BY-SA-3.0"
 
 # Metadata provenance: https://github.com/JamboreeStation/Jamboree-Station/blob/9b11a6589eb16cefee31b0db8e31134f0e37d7b9/Resources/Textures/_EinsteinEngines/Clothing/Head/Envirohelms/genetics.rsi/meta.json
@@ -54090,7 +54090,7 @@ path = [
     "_EinsteinEngines/Clothing/Head/Envirohelms/genetics.rsi/on-equipped-HELMET.png",
 ]
 precedence = "closest"
-SPDX-FileCopyrightText = "Taken from TG station at commit https://github.com/tgstation/tgstation/commit/a3849062b8756e3c2176fa0b9bd80aef9facc3ef and modified by Skubman"
+SPDX-FileCopyrightText = "Taken from TG station at commit https://github.com/tgstation/tgstation/commit/a3849062b8756e3c2176fa0b9bd80aef9facc3ef and modified by Skubman, equipped sprites modified by Bibble for Jamboree"
 SPDX-License-Identifier = "CC-BY-SA-3.0"
 
 # Metadata provenance: https://github.com/JamboreeStation/Jamboree-Station/blob/9b11a6589eb16cefee31b0db8e31134f0e37d7b9/Resources/Textures/_EinsteinEngines/Clothing/Head/Envirohelms/hop.rsi/meta.json
@@ -54102,7 +54102,7 @@ path = [
     "_EinsteinEngines/Clothing/Head/Envirohelms/hop.rsi/on-equipped-HELMET.png",
 ]
 precedence = "closest"
-SPDX-FileCopyrightText = "Taken from TG station at commit https://github.com/tgstation/tgstation/commit/a3849062b8756e3c2176fa0b9bd80aef9facc3ef and modified by Skubman"
+SPDX-FileCopyrightText = "Taken from TG station at commit https://github.com/tgstation/tgstation/commit/a3849062b8756e3c2176fa0b9bd80aef9facc3ef and modified by Skubman, equipped sprites modified by Bibble for Jamboree"
 SPDX-License-Identifier = "CC-BY-SA-3.0"
 
 # Metadata provenance: https://github.com/JamboreeStation/Jamboree-Station/blob/9b11a6589eb16cefee31b0db8e31134f0e37d7b9/Resources/Textures/_EinsteinEngines/Clothing/Head/Envirohelms/hos.rsi/meta.json
@@ -54114,7 +54114,7 @@ path = [
     "_EinsteinEngines/Clothing/Head/Envirohelms/hos.rsi/on-equipped-HELMET.png",
 ]
 precedence = "closest"
-SPDX-FileCopyrightText = "Taken from TG station at commit https://github.com/tgstation/tgstation/commit/a3849062b8756e3c2176fa0b9bd80aef9facc3ef and modified by Skubman"
+SPDX-FileCopyrightText = "Taken from TG station at commit https://github.com/tgstation/tgstation/commit/a3849062b8756e3c2176fa0b9bd80aef9facc3ef and modified by Skubman, equipped sprites modified by Bibble for Jamboree"
 SPDX-License-Identifier = "CC-BY-SA-3.0"
 
 # Metadata provenance: https://github.com/JamboreeStation/Jamboree-Station/blob/9b11a6589eb16cefee31b0db8e31134f0e37d7b9/Resources/Textures/_EinsteinEngines/Clothing/Head/Envirohelms/hydroponics.rsi/meta.json
@@ -54126,7 +54126,7 @@ path = [
     "_EinsteinEngines/Clothing/Head/Envirohelms/hydroponics.rsi/on-equipped-HELMET.png",
 ]
 precedence = "closest"
-SPDX-FileCopyrightText = "Taken from TG station at commit https://github.com/tgstation/tgstation/commit/a3849062b8756e3c2176fa0b9bd80aef9facc3ef and modified by Skubman"
+SPDX-FileCopyrightText = "Taken from TG station at commit https://github.com/tgstation/tgstation/commit/a3849062b8756e3c2176fa0b9bd80aef9facc3ef and modified by Skubman, equipped sprites modified by Bibble for Jamboree"
 SPDX-License-Identifier = "CC-BY-SA-3.0"
 
 # Metadata provenance: https://github.com/JamboreeStation/Jamboree-Station/blob/9b11a6589eb16cefee31b0db8e31134f0e37d7b9/Resources/Textures/_EinsteinEngines/Clothing/Head/Envirohelms/janitor.rsi/meta.json
@@ -54138,7 +54138,7 @@ path = [
     "_EinsteinEngines/Clothing/Head/Envirohelms/janitor.rsi/on-equipped-HELMET.png",
 ]
 precedence = "closest"
-SPDX-FileCopyrightText = "Taken from TG station at commit https://github.com/tgstation/tgstation/commit/a3849062b8756e3c2176fa0b9bd80aef9facc3ef and modified by Skubman"
+SPDX-FileCopyrightText = "Taken from TG station at commit https://github.com/tgstation/tgstation/commit/a3849062b8756e3c2176fa0b9bd80aef9facc3ef and modified by Skubman, equipped sprites modified by Bibble for Jamboree"
 SPDX-License-Identifier = "CC-BY-SA-3.0"
 
 # Metadata provenance: https://github.com/JamboreeStation/Jamboree-Station/blob/9b11a6589eb16cefee31b0db8e31134f0e37d7b9/Resources/Textures/_EinsteinEngines/Clothing/Head/Envirohelms/medical.rsi/meta.json
@@ -54150,7 +54150,7 @@ path = [
     "_EinsteinEngines/Clothing/Head/Envirohelms/medical.rsi/on-equipped-HELMET.png",
 ]
 precedence = "closest"
-SPDX-FileCopyrightText = "Taken from TG station at commit https://github.com/tgstation/tgstation/commit/a3849062b8756e3c2176fa0b9bd80aef9facc3ef and modified by Skubman"
+SPDX-FileCopyrightText = "Taken from TG station at commit https://github.com/tgstation/tgstation/commit/a3849062b8756e3c2176fa0b9bd80aef9facc3ef and modified by Skubman, equipped sprites modified by Bibble for Jamboree"
 SPDX-License-Identifier = "CC-BY-SA-3.0"
 
 # Metadata provenance: https://github.com/JamboreeStation/Jamboree-Station/blob/9b11a6589eb16cefee31b0db8e31134f0e37d7b9/Resources/Textures/_EinsteinEngines/Clothing/Head/Envirohelms/mime.rsi/meta.json
@@ -54162,7 +54162,7 @@ path = [
     "_EinsteinEngines/Clothing/Head/Envirohelms/mime.rsi/on-equipped-HELMET.png",
 ]
 precedence = "closest"
-SPDX-FileCopyrightText = "Taken from TG station at commit https://github.com/tgstation/tgstation/commit/a3849062b8756e3c2176fa0b9bd80aef9facc3ef and modified by Skubman"
+SPDX-FileCopyrightText = "Taken from TG station at commit https://github.com/tgstation/tgstation/commit/a3849062b8756e3c2176fa0b9bd80aef9facc3ef and modified by Skubman, equipped sprites modified by Bibble for Jamboree"
 SPDX-License-Identifier = "CC-BY-SA-3.0"
 
 # Metadata provenance: https://github.com/JamboreeStation/Jamboree-Station/blob/9b11a6589eb16cefee31b0db8e31134f0e37d7b9/Resources/Textures/_EinsteinEngines/Clothing/Head/Envirohelms/paramedic.rsi/meta.json
@@ -54174,7 +54174,7 @@ path = [
     "_EinsteinEngines/Clothing/Head/Envirohelms/paramedic.rsi/on-equipped-HELMET.png",
 ]
 precedence = "closest"
-SPDX-FileCopyrightText = "Taken from TG station at commit https://github.com/tgstation/tgstation/commit/a3849062b8756e3c2176fa0b9bd80aef9facc3ef and modified by Skubman"
+SPDX-FileCopyrightText = "Taken from TG station at commit https://github.com/tgstation/tgstation/commit/a3849062b8756e3c2176fa0b9bd80aef9facc3ef and modified by Skubman, equipped sprites modified by Bibble for Jamboree"
 SPDX-License-Identifier = "CC-BY-SA-3.0"
 
 # Metadata provenance: https://github.com/JamboreeStation/Jamboree-Station/blob/9b11a6589eb16cefee31b0db8e31134f0e37d7b9/Resources/Textures/_EinsteinEngines/Clothing/Head/Envirohelms/plain.rsi/meta.json
@@ -54190,7 +54190,7 @@ path = [
     "_EinsteinEngines/Clothing/Head/Envirohelms/plain.rsi/on-inhand-right.png",
 ]
 precedence = "closest"
-SPDX-FileCopyrightText = "Taken from TG station at commit https://github.com/tgstation/tgstation/commit/a3849062b8756e3c2176fa0b9bd80aef9facc3ef and modified by Skubman"
+SPDX-FileCopyrightText = "Taken from TG station at commit https://github.com/tgstation/tgstation/commit/a3849062b8756e3c2176fa0b9bd80aef9facc3ef and modified by Skubman, equipped sprites modified by Bibble for Jamboree"
 SPDX-License-Identifier = "CC-BY-SA-3.0"
 
 # Metadata provenance: https://github.com/JamboreeStation/Jamboree-Station/blob/9b11a6589eb16cefee31b0db8e31134f0e37d7b9/Resources/Textures/_EinsteinEngines/Clothing/Head/Envirohelms/rd.rsi/meta.json
@@ -54202,7 +54202,7 @@ path = [
     "_EinsteinEngines/Clothing/Head/Envirohelms/rd.rsi/on-equipped-HELMET.png",
 ]
 precedence = "closest"
-SPDX-FileCopyrightText = "Taken from TG station at commit https://github.com/tgstation/tgstation/commit/a3849062b8756e3c2176fa0b9bd80aef9facc3ef and modified by Skubman"
+SPDX-FileCopyrightText = "Taken from TG station at commit https://github.com/tgstation/tgstation/commit/a3849062b8756e3c2176fa0b9bd80aef9facc3ef and modified by Skubman, equipped sprites modified by Bibble for Jamboree"
 SPDX-License-Identifier = "CC-BY-SA-3.0"
 
 # Metadata provenance: https://github.com/JamboreeStation/Jamboree-Station/blob/9b11a6589eb16cefee31b0db8e31134f0e37d7b9/Resources/Textures/_EinsteinEngines/Clothing/Head/Envirohelms/roboticist.rsi/meta.json
@@ -54214,7 +54214,7 @@ path = [
     "_EinsteinEngines/Clothing/Head/Envirohelms/roboticist.rsi/on-equipped-HELMET.png",
 ]
 precedence = "closest"
-SPDX-FileCopyrightText = "Taken from TG station at commit https://github.com/tgstation/tgstation/commit/a3849062b8756e3c2176fa0b9bd80aef9facc3ef and modified by Skubman"
+SPDX-FileCopyrightText = "Taken from TG station at commit https://github.com/tgstation/tgstation/commit/a3849062b8756e3c2176fa0b9bd80aef9facc3ef and modified by Skubman, equipped sprites modified by Bibble for Jamboree"
 SPDX-License-Identifier = "CC-BY-SA-3.0"
 
 # Metadata provenance: https://github.com/JamboreeStation/Jamboree-Station/blob/9b11a6589eb16cefee31b0db8e31134f0e37d7b9/Resources/Textures/_EinsteinEngines/Clothing/Head/Envirohelms/salvage.rsi/meta.json
@@ -54226,7 +54226,7 @@ path = [
     "_EinsteinEngines/Clothing/Head/Envirohelms/salvage.rsi/on-equipped-HELMET.png",
 ]
 precedence = "closest"
-SPDX-FileCopyrightText = "Taken from TG station at commit https://github.com/tgstation/tgstation/commit/a3849062b8756e3c2176fa0b9bd80aef9facc3ef and modified by Skubman"
+SPDX-FileCopyrightText = "Taken from TG station at commit https://github.com/tgstation/tgstation/commit/a3849062b8756e3c2176fa0b9bd80aef9facc3ef and modified by Skubman, equipped sprites modified by Bibble for Jamboree"
 SPDX-License-Identifier = "CC-BY-SA-3.0"
 
 # Metadata provenance: https://github.com/JamboreeStation/Jamboree-Station/blob/9b11a6589eb16cefee31b0db8e31134f0e37d7b9/Resources/Textures/_EinsteinEngines/Clothing/Head/Envirohelms/scientist.rsi/meta.json
@@ -54238,7 +54238,7 @@ path = [
     "_EinsteinEngines/Clothing/Head/Envirohelms/scientist.rsi/on-equipped-HELMET.png",
 ]
 precedence = "closest"
-SPDX-FileCopyrightText = "Taken from TG station at commit https://github.com/tgstation/tgstation/commit/a3849062b8756e3c2176fa0b9bd80aef9facc3ef and modified by Skubman"
+SPDX-FileCopyrightText = "Taken from TG station at commit https://github.com/tgstation/tgstation/commit/a3849062b8756e3c2176fa0b9bd80aef9facc3ef and modified by Skubman, equipped sprites modified by Bibble for Jamboree"
 SPDX-License-Identifier = "CC-BY-SA-3.0"
 
 # Metadata provenance: https://github.com/JamboreeStation/Jamboree-Station/blob/9b11a6589eb16cefee31b0db8e31134f0e37d7b9/Resources/Textures/_EinsteinEngines/Clothing/Head/Envirohelms/tacticool.rsi/meta.json
@@ -54250,7 +54250,7 @@ path = [
     "_EinsteinEngines/Clothing/Head/Envirohelms/tacticool.rsi/on-equipped-HELMET.png",
 ]
 precedence = "closest"
-SPDX-FileCopyrightText = "Taken from TG station at commit https://github.com/tgstation/tgstation/commit/a3849062b8756e3c2176fa0b9bd80aef9facc3ef modified by Skubman for Space Station 14"
+SPDX-FileCopyrightText = "Taken from TG station at commit https://github.com/tgstation/tgstation/commit/a3849062b8756e3c2176fa0b9bd80aef9facc3ef modified by Skubman for Space Station 14, equipped sprites modified by Bibble for Jamboree"
 SPDX-License-Identifier = "CC-BY-SA-3.0"
 
 # Metadata provenance: https://github.com/JamboreeStation/Jamboree-Station/blob/9b11a6589eb16cefee31b0db8e31134f0e37d7b9/Resources/Textures/_EinsteinEngines/Clothing/Head/Envirohelms/virology.rsi/meta.json
@@ -54262,7 +54262,7 @@ path = [
     "_EinsteinEngines/Clothing/Head/Envirohelms/virology.rsi/on-equipped-HELMET.png",
 ]
 precedence = "closest"
-SPDX-FileCopyrightText = "Taken from TG station at commit https://github.com/tgstation/tgstation/commit/a3849062b8756e3c2176fa0b9bd80aef9facc3ef and modified by Skubman"
+SPDX-FileCopyrightText = "Taken from TG station at commit https://github.com/tgstation/tgstation/commit/a3849062b8756e3c2176fa0b9bd80aef9facc3ef and modified by Skubman, equipped sprites modified by Bibble for Jamboree"
 SPDX-License-Identifier = "CC-BY-SA-3.0"
 
 # Metadata provenance: https://github.com/JamboreeStation/Jamboree-Station/blob/9b11a6589eb16cefee31b0db8e31134f0e37d7b9/Resources/Textures/_EinsteinEngines/Clothing/Head/Envirohelms/warden.rsi/meta.json
@@ -54274,7 +54274,7 @@ path = [
     "_EinsteinEngines/Clothing/Head/Envirohelms/warden.rsi/on-equipped-HELMET.png",
 ]
 precedence = "closest"
-SPDX-FileCopyrightText = "Taken from TG station at commit https://github.com/tgstation/tgstation/commit/a3849062b8756e3c2176fa0b9bd80aef9facc3ef and modified by Skubman"
+SPDX-FileCopyrightText = "Taken from TG station at commit https://github.com/tgstation/tgstation/commit/a3849062b8756e3c2176fa0b9bd80aef9facc3ef and modified by Skubman, equipped sprites modified by Bibble for Jamboree"
 SPDX-License-Identifier = "CC-BY-SA-3.0"
 
 # Metadata provenance: https://github.com/JamboreeStation/Jamboree-Station/blob/9b11a6589eb16cefee31b0db8e31134f0e37d7b9/Resources/Textures/_EinsteinEngines/Clothing/Head/Envirohelms/white.rsi/meta.json
@@ -61924,7 +61924,7 @@ path = [
     "_Goobstation/Clothing/Uniforms/Jumpskirt/RND/rnd.rsi/icon.png",
 ]
 precedence = "closest"
-SPDX-FileCopyrightText = "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/c838ba21dae97db345e0113f99596decd1d66039. In hand sprite scaled down by potato1234_x, monkey derivative made by brainfood1183 (github) for ss14, resprited from https://github.com/space-syndicate/space-station-14/commit/ea49d33ef6875a9cac4a328dc24d39771d61debd by Deenkaide (github)"
+SPDX-FileCopyrightText = "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/c838ba21dae97db345e0113f99596decd1d66039. In hand sprite scaled down by potato1234_x, monkey derivative made by brainfood1183 (github) for ss14, resprited from https://github.com/space-syndicate/space-station-14/commit/ea49d33ef6875a9cac4a328dc24d39771d61debd by Deenkaide (github), tie recolored by Bibble for Jamboree"
 SPDX-License-Identifier = "CC-BY-SA-3.0"
 
 # Metadata provenance: https://github.com/JamboreeStation/Jamboree-Station/blob/9b11a6589eb16cefee31b0db8e31134f0e37d7b9/Resources/Textures/_Goobstation/Clothing/Uniforms/Jumpskirt/RND/rndturtle.rsi/meta.json
@@ -63021,7 +63021,7 @@ path = [
     "_Goobstation/Clothing/Uniforms/Jumpsuit/RND/rnd.rsi/icon.png",
 ]
 precedence = "closest"
-SPDX-FileCopyrightText = "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/c838ba21dae97db345e0113f99596decd1d66039. In hand sprite scaled down by potato1234_x, monkey made by brainfood1183 (github) for ss14, reptilian made by kuro(388673708753027083), resprited from https://github.com/space-syndicate/space-station-14/commit/ea49d33ef6875a9cac4a328dc24d39771d61debd by Deenkaide (github)"
+SPDX-FileCopyrightText = "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/c838ba21dae97db345e0113f99596decd1d66039. In hand sprite scaled down by potato1234_x, monkey made by brainfood1183 (github) for ss14, reptilian made by kuro(388673708753027083), resprited from https://github.com/space-syndicate/space-station-14/commit/ea49d33ef6875a9cac4a328dc24d39771d61debd by Deenkaide (github), tie recolored by Bibble for Jamboree"
 SPDX-License-Identifier = "CC-BY-SA-3.0"
 
 # Metadata provenance: https://github.com/JamboreeStation/Jamboree-Station/blob/9b11a6589eb16cefee31b0db8e31134f0e37d7b9/Resources/Textures/_Goobstation/Clothing/Uniforms/Jumpsuit/RND/rndturtle.rsi/meta.json
@@ -79064,6 +79064,23 @@ precedence = "closest"
 SPDX-FileCopyrightText = "Made by YoruMidnight for Jamboree"
 SPDX-License-Identifier = "CC-BY-SA-3.0"
 
+# Metadata provenance: https://github.com/JamboreeStation/Jamboree-Station/blob/9b11a6589eb16cefee31b0db8e31134f0e37d7b9/Resources/Textures/_Jamboree/Mobs/Customization/plasmaman.rsi/meta.json
+[[annotations]]
+path = [
+    "_Jamboree/Mobs/Customization/plasmaman.rsi/angry.png",
+    "_Jamboree/Mobs/Customization/plasmaman.rsi/big.png",
+    "_Jamboree/Mobs/Customization/plasmaman.rsi/cyclops.png",
+    "_Jamboree/Mobs/Customization/plasmaman.rsi/frown.png",
+    "_Jamboree/Mobs/Customization/plasmaman.rsi/grimace.png",
+    "_Jamboree/Mobs/Customization/plasmaman.rsi/grin.png",
+    "_Jamboree/Mobs/Customization/plasmaman.rsi/nose.png",
+    "_Jamboree/Mobs/Customization/plasmaman.rsi/serious.png",
+    "_Jamboree/Mobs/Customization/plasmaman.rsi/surprised.png",
+]
+precedence = "closest"
+SPDX-FileCopyrightText = ""Made by Bibble for Jamboree, inspired by and some (angry, big, and cyclops) adapted from https://github.com/Goob-Station/Goob-Station/pull/7565 by bobbble on github, nose directly by bobbble on github.","
+SPDX-License-Identifier = "CC-BY-SA-3.0"
+
 # Metadata provenance: https://github.com/JamboreeStation/Jamboree-Station/blob/9b11a6589eb16cefee31b0db8e31134f0e37d7b9/Resources/Textures/_Jamboree/Mobs/Demons/bubblegum.rsi/meta.json
 [[annotations]]
 path = [
@@ -86512,3 +86529,4 @@ path = [
 precedence = "closest"
 SPDX-FileCopyrightText = "Made by Flareguy for Space Station 14"
 SPDX-License-Identifier = "CC0-1.0"
+

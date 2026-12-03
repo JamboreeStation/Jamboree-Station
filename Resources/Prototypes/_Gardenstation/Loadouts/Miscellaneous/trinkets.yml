@@ -3,3 +3,4 @@
   storage:
     back:
     - PlushieChoicesTadpole
+  groupBy: "plushies" #jamboree

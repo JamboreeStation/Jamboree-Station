@@ -1,0 +1,82 @@
+# SPDX-FileCopyrightText: 2025 Baine Junk <wym0n@proton.me>
+# SPDX-FileCopyrightText: 2025 Bibble-B-Boop <mysticball8@gmail.com>
+# SPDX-FileCopyrightText: 2025 JamboreeBot <JamboreeBot@proton.me>
+#
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+- type: loadout
+  id: DripHighHeels
+  storage:
+    back:
+    - ClothingShoesHighheelBoots
+  groupBy: "cosmetics" #jamboree
+
+- type: loadout
+  id: DripBling
+  storage:
+    back:
+    - ClothingNeckBling
+  groupBy: "jewelry" #jamboree
+
+- type: loadout
+  id: Wristwatch
+  storage:
+    back:
+    - Wristwatch
+  groupBy: "jewelry" #jamboree
+
+- type: loadout
+  id: DripSolidHeadband
+  storage:
+    back:
+    - ClothingHeadHatSolidHeadband
+  groupBy: "cosmetics" #jamboree
+
+- type: loadout
+  id: DripSombrero
+  storage:
+    back:
+    - ClothingHeadHatSombrero
+  groupBy: "cosmetics" #jamboree
+
+- type: loadout
+  id: DripPoncho
+  storage:
+    back:
+    - ClothingOuterPoncho
+  groupBy: "cosmetics" #jamboree
+
+- type: loadout
+  id: DripUshanka
+  storage:
+    back:
+    - ClothingHeadHatUshanka
+  groupBy: "cosmetics" #jamboree
+
+- type: loadout
+  id: DripWehcellentCap
+  storage:
+    back:
+    - ClothingHeadWehcellentCap
+  groupBy: "cosmetics" #jamboree
+
+- type: loadout
+  id: DripYakuzaCoat
+  storage:
+    back:
+    - ClothingOuterDameDane
+  groupBy: "cosmetics" #jamboree
+
+- type: loadout
+  id: DripYakuzaOutfit
+  storage:
+    back:
+    - ClothingUniformJumpsuitDameDane
+  groupBy: "cosmetics" #jamboree
+
+- type: loadout
+  id: DripYakuzaShoes
+  storage:
+    back:
+    - ClothingShoesDameDane
+  groupBy: "cosmetics" #jamboree

@@ -187,6 +187,17 @@
   - FlowerWreath
   - Hairflower
   - Headphones
+  # jamboree, moving the drip
+  - DripHighHeels
+  - DripWehcellentCap
+  - DripSolidHeadband
+  - DripSombrero
+  - DripPoncho
+  - DripUshanka
+  - DripYakuzaCoat
+  - DripYakuzaOutfit
+  - DripYakuzaShoes
+  # jamboree, moving the drip
   - PlushieLizard
   - PlushieSpaceLizard
   - PlushieChoicesTadpole # gds
@@ -203,7 +214,6 @@
   - Football #jambo
   - Tennisball #jambo
   - Beachball #jambo
-  - ThreeCandles
   - Lighter
   - CheapLighter #jamboree
   - FlippoLighter #jamboree
@@ -217,6 +227,8 @@
   - CigPackCandy #jambo, DV
   - CigarCase
   - CigarGold
+  - ClothingNeckLanyard #Harmony
+  - ThreeCandles
   - BoxFolderBaseThreePapers
   - BoxFolderPlasticClipboardThreePapers
   - BoxFolderClipboardThreePapers
@@ -247,10 +259,19 @@
   - ClothingNeckCloakPan
   - ClothingNeckCloakEnby
   - ClothingNeckCloakTrans
-  - ClothingNeckLanyard #Harmony
   - CardBoxBlack # GoobStation
   - CardBoxNanotrasen # GoobStation
   - CardBoxTarot # Impstation
+  # Begin DeltaV Additions
+  - GoldRing
+  - SilverRing
+  - Cane
+  - WhiteCane
+  - TapeRecorder
+  - DrinkOniGourd
+  # End DeltaV Additions
+  - DripBling #jamboree, moving drip
+  - Wristwatch #jamboree
   - FoodSnackLollypopWrapped # Goobstation
   - FoodSnackLollypopWrappedRainbow # Goobstation
   - FoodSnackLollypopWrappedCarp # Goobstation
@@ -280,14 +301,6 @@
   - TowelColorMime
   - TowelColorSilver
   - TowelColorGold
-  # Begin DeltaV Additions
-  - GoldRing
-  - SilverRing
-  - Cane
-  - WhiteCane
-  - TapeRecorder
-  - DrinkOniGourd
-  # End DeltaV Additions
 
 - type: loadoutGroup
   id: Glasses
@@ -551,6 +564,7 @@
   id: PassengerJumpsuit
   name: loadout-group-passenger-jumpsuit
   loadouts:
+  - JumpsuitRecruit #Goob, moved by Jamboree up here because it is a suit for a new player and thus it kind of makes sense for it to be the default.
   - GreyJumpsuit
   - GreyJumpskirt
   - GreyTurtleneck #DV
@@ -639,12 +653,11 @@
   - Kilt
   - RatKingShirt  # Nyanotrasen
   - VaultJumpsuit #Nuclear 14
+  - OverallsJumpsuit #Goobstation
  # Impstation changes begin
   - SailorSuit
   - CavemanHides
  # goob changes start
-  - JumpsuitRecruit
-  - OverallsJumpsuit
   - GreyMJ
   - BlackMJ
   - BlueMJ
@@ -765,7 +778,6 @@
   - CorpoHat #jamboree
   - BartenderHead
   - BartenderBowler
-  - SecretaryHead #DV
   - Bellhop #nyanotrasen
 
 - type: loadoutGroup
@@ -776,8 +788,6 @@
   - GreenJumpskirt #jamboree
   - ValetSuit #frontier
   - ValetSkirt #frontier
-  - SecretarySuit #DV
-  - SecretarySkirt #DV
   - WaiterSuit #DV
   - WaiterSkirt #DV
   - WorkVest #DV
@@ -1375,7 +1385,7 @@
   - BartenderHead
   - BartenderBowler
   - MusicianShako #imp
-  - TetoWig #ADT
+#  - TetoWig #ADT #Jamboree, disabled to be in line with other performer items.
 
 - type: loadoutGroup
   id: MusicianNeck
@@ -1396,7 +1406,7 @@
   - MusicianSingerDress #imp
   - BlackTangoDress #ADT
   - WhiteTangoDress #ADT
-  - TetoSkirt #ADT
+#  - TetoSkirt #ADT #Jamboree, disabled to be in line with other performer items.
   - ServiceMJ # goob
 
 - type: loadoutGroup
@@ -2627,22 +2637,22 @@
   loadouts:
   - LoadoutSpeciesBreathToolSecurity
 
-- type: loadoutGroup # Jamboree
-  id: Drip
-  name: loadout-group-drip
-  minLimit: 0
-  maxLimit: 3
-  loadouts:
-  - DripHighHeels
-  - DripWehcellentCap
-  - DripBling
-  - DripSolidHeadband
-  - DripSombrero
-  - DripPoncho
-  - DripUshanka
-  - DripYakuzaCoat
-  - DripYakuzaOutfit
-  - DripYakuzaShoes
+#- type: loadoutGroup # Jamboree
+#  id: Drip
+#  name: loadout-group-drip
+#  minLimit: 0
+#  maxLimit: 3
+#  loadouts:
+#  - DripHighHeels
+#  - DripWehcellentCap
+#  - DripBling
+#  - DripSolidHeadband
+#  - DripSombrero
+#  - DripPoncho
+#  - DripUshanka
+#  - DripYakuzaCoat
+#  - DripYakuzaOutfit
+#  - DripYakuzaShoes
 
 - type: loadoutGroup
   id: CargoTechnicianID

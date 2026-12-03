@@ -1,0 +1,306 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# HEAD
+
+## DEFAULTS
+
+# eyes
+- type: marking
+  id: PlasmamanMarkingEyesAngry
+  bodyPart: Eyes
+  markingCategory: Head
+  speciesRestriction: [Plasmaman]
+  forcedColoring: false
+  coloring:
+    default:
+      type:
+        !type:EyeColoring
+  sprites:
+  - sprite: _Jamboree/Mobs/Customization/plasmaman.rsi
+    state: angry
+
+- type: marking
+  id: PlasmamanMarkingEyesBig
+  bodyPart: Eyes
+  markingCategory: Head
+  speciesRestriction: [Plasmaman]
+  forcedColoring: false
+  coloring:
+    default:
+      type:
+        !type:EyeColoring
+  sprites:
+  - sprite: _Jamboree/Mobs/Customization/plasmaman.rsi
+    state: big
+
+- type: marking
+  id: PlasmamanMarkingEyesCyclops
+  bodyPart: Eyes
+  markingCategory: Head
+  speciesRestriction: [Plasmaman]
+  forcedColoring: false
+  coloring:
+    default:
+      type:
+        !type:EyeColoring
+  sprites:
+  - sprite: _Jamboree/Mobs/Customization/plasmaman.rsi
+    state: cyclops
+
+- type: marking
+  id: PlasmamanMarkingEyesSerious
+  bodyPart: Eyes
+  markingCategory: Head
+  speciesRestriction: [Plasmaman]
+  forcedColoring: false
+  coloring:
+    default:
+      type:
+        !type:EyeColoring
+  sprites:
+  - sprite: _Jamboree/Mobs/Customization/plasmaman.rsi
+    state: serious
+
+- type: marking
+  id: PlasmamanMarkingEyesSurprised
+  bodyPart: Eyes
+  markingCategory: Head
+  speciesRestriction: [Plasmaman]
+  forcedColoring: false
+  coloring:
+    default:
+      type:
+        !type:EyeColoring
+  sprites:
+  - sprite: _Jamboree/Mobs/Customization/plasmaman.rsi
+    state: surprised
+
+# Mouth
+- type: marking
+  id: PlasmamanMarkingMouthFrown
+  bodyPart: Eyes
+  markingCategory: Head
+  speciesRestriction: [Plasmaman]
+  forcedColoring: false
+  coloring:
+    default:
+      type:
+        !type:EyeColoring
+  sprites:
+  - sprite: _Jamboree/Mobs/Customization/plasmaman.rsi
+    state: frown
+
+- type: marking
+  id: PlasmamanMarkingMouthGrimace
+  bodyPart: Eyes
+  markingCategory: Head
+  speciesRestriction: [Plasmaman]
+  forcedColoring: false
+  coloring:
+    default:
+      type:
+        !type:EyeColoring
+  sprites:
+  - sprite: _Jamboree/Mobs/Customization/plasmaman.rsi
+    state: grimace
+
+- type: marking
+  id: PlasmamanMarkingMouthGrin
+  bodyPart: Eyes
+  markingCategory: Head
+  speciesRestriction: [Plasmaman]
+  forcedColoring: false
+  coloring:
+    default:
+      type:
+        !type:EyeColoring
+  sprites:
+  - sprite: _Jamboree/Mobs/Customization/plasmaman.rsi
+    state: grin
+
+#Nose
+- type: marking
+  id: PlasmamanMarkingNose
+  bodyPart: Head
+  markingCategory: Head
+  speciesRestriction: [Plasmaman]
+  forcedColoring: false
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+        color: "#FFFFFFFF"
+  sprites:
+  - sprite: _Jamboree/Mobs/Customization/plasmaman.rsi
+    state: nose
+
+# Head
+- type: marking
+  id: PlasmamanMarkingHead
+  bodyPart: Head
+  markingCategory: Head
+  speciesRestriction: [Plasmaman]
+  forcedColoring: false
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+        color: "#FFFFFFFF"
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/Plasmaman/parts.rsi
+    state: head_m
+
+#Chest
+- type: marking
+  id: PlasmamanMarkingChest
+  bodyPart: Chest
+  markingCategory: Chest
+  speciesRestriction: [Plasmaman]
+  forcedColoring: false
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+        color: "#FFFFFFFF"
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/Plasmaman/parts.rsi
+    state: chest_m
+
+#Groin
+- type: marking
+  id: PlasmamanMarkingGroin
+  bodyPart: Groin
+  markingCategory: Groin
+  speciesRestriction: [Plasmaman]
+  forcedColoring: false
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+        color: "#FFFFFFFF"
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/Plasmaman/parts.rsi
+    state: groin_m
+
+#Legs
+- type: marking
+  id: PlasmamanMarkingLLeg
+  bodyPart: LLeg
+  markingCategory: LeftLeg
+  speciesRestriction: [Plasmaman]
+  forcedColoring: false
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+        color: "#FFFFFFFF"
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/Plasmaman/parts.rsi
+    state: l_leg
+
+- type: marking
+  id: PlasmamanMarkingRLeg
+  bodyPart: RLeg
+  markingCategory: RightLeg
+  speciesRestriction: [Plasmaman]
+  forcedColoring: false
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+        color: "#FFFFFFFF"
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/Plasmaman/parts.rsi
+    state: r_leg
+
+#Arms
+- type: marking
+  id: PlasmamanMarkingLArm
+  bodyPart: LArm
+  markingCategory: LeftArm
+  speciesRestriction: [Plasmaman]
+  forcedColoring: false
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+        color: "#FFFFFFFF"
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/Plasmaman/parts.rsi
+    state: l_arm
+
+- type: marking
+  id: PlasmamanMarkingRArm
+  bodyPart: RArm
+  markingCategory: RightArm
+  speciesRestriction: [Plasmaman]
+  forcedColoring: false
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+        color: "#FFFFFFFF"
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/Plasmaman/parts.rsi
+    state: r_arm
+
+# Feet
+- type: marking
+  id: PlasmamanMarkingLFoot
+  bodyPart: LFoot
+  markingCategory: LeftFoot
+  speciesRestriction: [Plasmaman]
+  forcedColoring: false
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+        color: "#FFFFFFFF"
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/Plasmaman/parts.rsi
+    state: l_foot
+
+- type: marking
+  id: PlasmamanMarkingRFoot
+  bodyPart: RFoot
+  markingCategory: RightFoot
+  speciesRestriction: [Plasmaman]
+  forcedColoring: false
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+        color: "#FFFFFFFF"
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/Plasmaman/parts.rsi
+    state: r_foot
+
+#hands
+- type: marking
+  id: PlasmamanMarkingLHand
+  bodyPart: LHand
+  markingCategory: LeftHand
+  speciesRestriction: [Plasmaman]
+  forcedColoring: false
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+        color: "#FFFFFFFF"
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/Plasmaman/parts.rsi
+    state: l_hand
+
+- type: marking
+  id: PlasmamanMarkingRHand
+  bodyPart: RHand
+  markingCategory: RightHand
+  speciesRestriction: [Plasmaman]
+  forcedColoring: false
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+        color: "#FFFFFFFF"
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/Plasmaman/parts.rsi
+    state: r_hand
