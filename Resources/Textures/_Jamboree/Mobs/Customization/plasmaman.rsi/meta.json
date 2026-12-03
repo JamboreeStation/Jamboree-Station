@@ -1,0 +1,47 @@
+{
+    "version": 1,
+    "size": {
+        "x": 32,
+        "y": 32
+    },
+    "copyright": "Made by Bibble for Jamboree, inspired by and some (angry, big, and cyclops) adapted from https://github.com/Goob-Station/Goob-Station/pull/7565 by bobbble on github, nose directly by bobbble on github.",
+    "license": "CC-BY-SA-3.0",
+    "states": [
+        {
+            "name": "angry",
+            "directions": 4
+        },
+        {
+            "name": "big",
+            "directions": 4
+        },
+        {
+            "name": "cyclops",
+            "directions": 4
+        },
+        {
+            "name": "frown",
+            "directions": 4
+        },
+        {
+            "name": "grimace",
+            "directions": 4
+        },
+        {
+            "name": "grin",
+            "directions": 4
+        },
+        {
+            "name": "nose",
+            "directions": 4
+        },
+        {
+            "name": "serious",
+            "directions": 4
+        },
+        {
+            "name": "surprised",
+            "directions": 4
+        }
+    ]
+}
