@@ -20,6 +20,7 @@
   roles:
   - Bartender
   - Botanist
+  - Boxer #Jamboree, duped to service for clarity.
   - Chaplain
   - Chef
   - Clown
@@ -30,6 +31,7 @@
   - Mime
   - Musician
   - Passenger
+  - RadioHost # Goobstation #jamboree, duped to service for clarity.
   - Reporter
   - Visitor
   - ServiceWorker
