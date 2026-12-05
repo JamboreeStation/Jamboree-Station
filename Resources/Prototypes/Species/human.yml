@@ -74,7 +74,7 @@
       points: 1
       required: false
     UndergarmentBottom:
-      points: 8
+      points: 1 #Jamboree, shouldn't be 8 lmao
       required: false
     HeadSide:
       points: 8
