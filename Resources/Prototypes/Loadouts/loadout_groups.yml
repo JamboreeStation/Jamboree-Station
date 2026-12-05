@@ -2554,8 +2554,8 @@
   - WhiteShirt #ADT
 
 - type: loadoutGroup
-  id: PsychologistJobTrinkets
-  name: loadout-group-jobtrinkets
+  id: BoxerJumpsuit
+  name: loadout-group-boxer-jumpsuit
   minLimit: 0
   loadouts:
   - BoxerShorts
