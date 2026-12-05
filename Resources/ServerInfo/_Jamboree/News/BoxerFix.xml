@@ -1,0 +1,10 @@
+<Document>
+# Boxer is no Longer Psychologist eta now!
+
+Well. The psychologist shouldn't have an identity crisis anymore with Boxer.
+
+The original bug was that during our merge one line got deleted from YAML in regards to loadouts.
+
+So after restoring, the Psychologist should now act like it retired from the ring and the Boxer now comes out of hiding.
+Hooray!
+</Document>

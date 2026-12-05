@@ -1,0 +1,6 @@
+- type: newsEntry
+  id: JamboreeBoxerFix
+  title: news-boxer-fix-title
+  summary: news-boxer-fix-summary
+  date: 2026-12-05 # News is in YYYY/MM/DD format.
+  document: /ServerInfo/_Jamboree/News/BoxerFix.xml
