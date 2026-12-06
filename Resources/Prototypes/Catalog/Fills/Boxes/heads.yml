@@ -24,6 +24,8 @@
         - id: AtmosMonitoringComputerCircuitboard
         - id: PowerComputerCircuitboard
         - id: SolarControlComputerCircuitboard
+        - id: CargoRequestEngineeringComputerCircuitboard #jamboree
+        - id: TelecomTrafficComputerCircuitboard #jamboree
 
 - type: entity
   parent: ToteBase
@@ -36,6 +38,11 @@
         children:
         - id: MedicalTechFabCircuitboard
         - id: CargoRequestMedicalComputerCircuitboard
+        - id: CloningPodMachineCircuitboard #jamboree
+        - id: CloningConsoleComputerCircuitboard #jamboree
+        - id: MedicalScannerMachineCircuitboard #jamboree
+        - id: DiagnoserMachineCircuitboard #jamboree
+        - id: VaccinatorMachineCircuitboard #jamboree
 
 - type: entity
   parent: ToteBase
@@ -49,6 +56,7 @@
         - id: IDComputerCircuitboard
         - id: FundingAllocationComputerCircuitboard
         - id: CargoRequestServiceComputerCircuitboard
+        - id: ServiceTechFabCircuitboard # Jamboree, movin shit over
 
 - type: entity
   parent: BoxStamps
@@ -91,6 +99,8 @@
         - id: SalvageMagnetMachineCircuitboard
         - id: SalvageJobBoardComputerCircuitboard
         - id: MailTeleporterMachineCircuitboard
+        - id: CargoTechFabCircuitboard # Jamboree
+        - id: LavalandShuttleConsoleCircuitboard # Jamboree
 
 - type: entity
   parent: BoxStamps
@@ -122,3 +132,4 @@
         - id: AnalysisComputerCircuitboard #Because sometimes round start artis just fucking explode on the pad.
         - id: ArtifactAnalyzerMachineCircuitboard
         - id: StationAiFixerCircuitboard
+        - id: XenobiologyBountyComputerCircuitboard #jamboree
