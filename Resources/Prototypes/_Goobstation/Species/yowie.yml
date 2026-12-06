@@ -71,6 +71,10 @@
 - type: markingPoints
   id: MobYowieMarkingLimits
   points:
+    Head:
+      points: 1
+      required: true
+      defaultMarkings: [ YowieFurHead ]
     Hair:
       points: 1
       required: false
@@ -91,7 +95,12 @@
       required: false
     Chest:
       points: 10
-      required: false
+      required: true
+      defaultMarkings: [ YowieFurChest ]
+    Groin:
+      points: 1
+      required: true
+      defaultMarkings: [ YowieFurGroin ]
     UndergarmentBottom:
       points: 1
       required: false
@@ -100,25 +109,31 @@
       required: false
     RightLeg:
       points: 2
-      required: false
+      required: true
+      defaultMarkings: [ YowieFurLegRight ]
     RightFoot:
       points: 2
-      required: false
+      required: true
+      defaultMarkings: [ YowieFurFeetRight ]
     LeftLeg:
       points: 2
-      required: false
+      required: true
+      defaultMarkings: [ YowieFurLegLeft ]
     LeftFoot:
       points: 2
-      required: false
+      required: true
+      defaultMarkings: [ YowieFurFeetLeft ]
     RightArm:
       points: 2
-      required: false
+      required: true
+      defaultMarkings: [ YowieFurArmRight ]
     RightHand:
       points: 3
       required: false
     LeftArm:
       points: 2
-      required: false
+      required: true
+      defaultMarkings: [ YowieFurArmLeft ]
     LeftHand:
       points: 3
       required: false
