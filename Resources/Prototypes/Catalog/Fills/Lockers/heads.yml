@@ -15,12 +15,10 @@
       prob: 0.75
     - id: ClothingHeadsetAltCargo
     - id: DoorRemoteCargo
-    - id: LavalandShuttleConsoleCircuitboard # Goobstation - Mining Shuttle Board
     - id: AstroNavCartridge
-    - id: CargoTechFabCircuitboard # Goobstation - Cargo Techfab
-    - id: MailTeleporterMachineCircuitboard # GoobStation port of DeltaV mail
+#    - id: MailTeleporterMachineCircuitboard # Jamboree, it's in the tote
     - id: BookCodeofConduct #Jamboree, all heads get CoC
-    - id: SalvageJobBoardComputerCircuitboard # Goobstation - This doesn't really have a use right now but it's there incase it ever gets use again
+#    - id: SalvageJobBoardComputerCircuitboard # It's in the tote
     - id: CargoMegaphone # goob - loudspeaker
     - id: PrinterDocFlatpack  # Corvax-Printer
 #    - id: SlotMachineHighRollerFlatPack # Jamboree - available in gear selector
@@ -156,7 +154,6 @@
     - id: WeaponDisabler
     - id: HOPUndeterminedWeapon # Jamboree - command gear selectors
     - id: ClothingEyesHudCommand
-    - id: ServiceTechFabCircuitboard # Goobstation - Service Techfab
     - id: WashingMachineFlatpack
     - id: CommandMegaphone # goob - loudspeakers
     - id: PrinterDocFlatpack  # Corvax-Printer
@@ -179,15 +176,13 @@
 #    - id: CandyBowlFilledLollypopsMystery #Jamboree, Remove when Halloween is over
     - id: AccessConfigurator
     - id: BoxEncryptionKeyEngineering
-    - id: CigarCase
-      prob: 0.15
+    - id: BoxCECircuitboards #Jamboree
     - id: ClothingBeltChiefEngineerFilled
     - id: ClothingEyesGlassesMeson
     - id: ClothingHandsGlovesColorYellow
     - id: CEUndeterminedWeapon # Jamboree - command gear selectors
     - id: ClothingHeadsetAltEngineering
     - id: DoorRemoteEngineering
-    - id: CargoRequestEngineeringComputerCircuitboard
     - id: RCD
     - id: RCDAmmo
     - id: RPD
@@ -259,15 +254,11 @@
     - id: DoorRemoteMedical
     - id: BookCodeofConduct #all heads get COC jamboree
 #    - id: Hypospray # jamboree - available in gear selector
-    - id: MedicalTechFabCircuitboard
+    - id: BoxCMOCircuitboards #Jamboree
     - id: WashingMachineFlatpack
-    - id: ComputerCargoRequestMedicalFlatpack # Goobstation
     - id: MedkitFilled
     - id: RubberStampCMO
     # Goobstation Start
-    - id: CloningpodFlatpack
-    - id: MedicalScannerFlatpack
-    - id: ComputerCloningConsoleFlatpack
     - id: BiomassReclaimerFlatpack
     - id: Multitool
     - id: ChemistryHotplateFlatPack
@@ -275,13 +266,8 @@
 #    - id: RapidSyringeGun # jamboree - available in gear selector
 #    - id: BoxSyringePax # jamboree - available in gear selector
     - id: ClothingBeltMilitaryWebbingCMOFilled
-    - id: ClothingBackpackDuffelSurgeryFilled
-    - id: MaterialSiloFlatpack
     # Shitmed
     - id: MedicalBiofabricatorFlatpack
-    # Virology
-    - id: DiseaseDiagnoserFlatPack
-    - id: VaccinatorFlatPack
     # Goobstation End
     - id: PrinterDocFlatpack  # Corvax-Printer
 
@@ -336,17 +322,14 @@
     - id: BookCodeofConduct #jamboree COC book
     - id: RDUndeterminedWeapon # Jamboree - command gear selectors
     #- id: ProtolatheMachineCircuitboard # Goobstation - Science Techfab
-    - id: ResearchComputerCircuitboard
     - id: ComputerCargoRequestScienceFlatpack # Goobstation
     - id: RubberStampRd
     - id: MaterialSiloFlatpack # Goob
-    # - id: EncryptionKeyBinary # goobstation - readd the cool binary channel access. fuck you. # Goobstation - WYCI + malf ai major
     - id: AnomalyLocator # GoobStation - adding anomaly locator to the RD locker to reduce the amount of anoms that crit
     - id: CigarCase
       prob: 0.15 # GoobStation - RD needs cigs for uhh... science...
-    - id: ScienceTechFabCircuitboard # Goobstation - Science Techfab
+#    - id: ScienceTechFabCircuitboard # Goobstation - Science Techfab
 #    - id: ClothingBeltGeminiHoloProjector # jamboree - available in gear selector
-    - id: XenobiologyBountyComputerCircuitboard # Goobstation
     - id: MMI # Goobstation
     - id: PrinterDocFlatpack  # Corvax-Printer
 
