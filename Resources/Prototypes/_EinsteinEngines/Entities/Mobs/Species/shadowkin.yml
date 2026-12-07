@@ -207,7 +207,7 @@
   - type: Speech
     allowedEmotes: ['Mars', 'Wurble']
 #  - type: CollectiveMind
-#    defaultChannel: Empathy
+#    defaultChannel: Empathy #Jamboree. Disabling round-start species hiveminds.
 #    channels:
 #    - Empathy
   - type: Tag
