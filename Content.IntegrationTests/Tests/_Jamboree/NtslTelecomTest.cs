@@ -198,7 +198,7 @@ def process_signal(sig) {
             "Anonymous tip: secret plan",
             "Attention all channels, everyone listen",
             "Telecomms, mute Bob",
-            "Oh Eight Ball, will it work?",
+            "Oh Nine Ball, will it work?",
             "call the shuttle",
         };
 
