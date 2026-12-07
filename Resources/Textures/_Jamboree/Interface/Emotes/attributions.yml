@@ -1,0 +1,18 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Attempted to keep the files in alphabetical order so its easier to audit.
+# Finding individual authors is an unfeasible task. If you can reference the author please do so.
+
+- files: ["sniff.png"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Created by Bibble"
+  source: "https://github.com/Bibble-B"
+
+- files: ["hum.png"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Created by Bibble"
+  source: "https://github.com/Bibble-B"
+
+- files: [blink.png]
+  license: "CC-BY-SA-3.0"
+  copyright: "Created by Bibble"
+  source: "https://github.com/Bibble-B"

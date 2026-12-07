@@ -1,0 +1,24 @@
+# Spoken by Gingerbread.
+- type: language
+  icon: LanguageIconAllulan
+  id: Allulan
+  iconUnderstood: false
+  isVisibleLanguage: true
+  speech:
+    color: "#c961a0"
+  obfuscation:
+    !type:SyllableObfuscation
+    minSyllables: 2
+    maxSyllables: 4
+    replacement:
+    - rra
+    - rro
+    - rri
+    - rre
+    - rr
+    - ck-ck
+    - ck-ct
+    - ack-ct
+    - ock-ck
+    - ick-ct
+    - uck-ct

@@ -32,6 +32,7 @@
   - BieselEckeckyikTranslator # omu thaven port from gds
   - BruinTranslator #Jamboree
   - UmameseTranslator #Jamboree
+  - AllulanTranslator #Jamboree
   position: -4, 4
   technologyPrerequisites:
   - AdvancedEntertainment
@@ -70,6 +71,7 @@
   - BieselEckeckyikTranslatorImplanter # omu thaven port from gds
   - BruinTranslatorImplanter #Jamboree
   - UmameseTranslatorImplanter #Jamboree
+  - AllulanTranslatorImplanter #Jamboree
   position: -4, 5
   technologyPrerequisites:
   - BasicTranslation

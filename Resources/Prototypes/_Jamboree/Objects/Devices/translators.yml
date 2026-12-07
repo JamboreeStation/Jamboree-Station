@@ -31,3 +31,20 @@
     requires:
     - TauCetiBasic
     - Umamese
+
+- type: entity
+  id: AllulanTranslator
+  parent: [ TranslatorPoweredBase ]
+  name: Allulan translator
+  description: Translates speech between Allulan and Basic. Tongue twisters not guranteed to translate properly!
+  components:
+  - type: HandheldTranslator
+    spoken:
+    - TauCetiBasic
+    - Allulan #jamboree
+    understood:
+    - Allulan #jamboree
+    - TauCetiBasic
+    requires:
+    - TauCetiBasic
+    - Allulan #jamboree

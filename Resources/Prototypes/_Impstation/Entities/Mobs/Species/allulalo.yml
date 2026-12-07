@@ -8,9 +8,9 @@
 #  - type: GoobAbsorbable # Omu, we don't have this
 #    biomassRestored: 1.0
   - type: Hunger
-    baseDecayRate: 0.02 # 30% ish more than default
+    baseDecayRate: 0.03 # 0.02 # 30% ish more than default # Omu, update for new base rate
   - type: Thirst
-    baseDecayRate: 0.02 # 30% ish more than default
+    baseDecayRate: 0.15 # 0.02 # 30% ish more than default # Omu, update for upstream thirst rate (also i'm fairly sure the original "30% ish more" is just flat out wrong)
   - type: Fixtures
     fixtures: # TODO: This needs a second fixture just for mob collisions.
       fix1:
@@ -40,6 +40,13 @@
     whitelist:
       components:
       - TooShortForUIWhitelist
+  - type: LanguageKnowledge
+    speaks:
+    - TauCetiBasic
+    - Allulan #jamboree
+    understands:
+    - TauCetiBasic
+    - Allulan #jamboree
   - type: AllulaloAccent
   - type: HeavyweightDrunk #Their blood is alcoholic. also a bird drinking you under the table is funny
   - type: CanEscapeInventory

@@ -82,6 +82,10 @@
       path: /Audio/_Goobstation/Voice/gulpexotic.ogg
     Surprised: # Goob
       path: /Audio/_Goobstation/Voice/surprised.ogg
+    Hum: # Goob
+      collection: MaleHums
+    Sniff: # Goob
+      path: /Audio/_WF/Wolfmed/Emotes/sniff_male1.ogg
   params:
     variation: 0.125
     pitch: 3
@@ -129,3 +133,7 @@
       path: /Audio/_Goobstation/Voice/gulpexotic.ogg
     Surprised: # Goob
       path: /Audio/_Goobstation/Voice/surprised.ogg
+    Hum: # Goob
+      collection: MaleHums
+    Sniff: # Goob
+      path: /Audio/_WF/Wolfmed/Emotes/sniff_male1.ogg

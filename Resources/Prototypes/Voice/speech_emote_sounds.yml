@@ -212,6 +212,10 @@
       path: /Audio/_Goobstation/Voice/Human/gulp.ogg ## GOOB CONTENT END
     Surprised: # Goob
       path: /Audio/_Goobstation/Voice/surprised.ogg
+    Hum: # Goob
+      collection: MonkeyScreeches
+    Sniff: # Goob
+      path: /Audio/_WF/Wolfmed/Emotes/sniff_male1.ogg
     Mars: # jamboree - juice that makes you mar
       path: /Audio/_EinsteinEngines/Voice/Shadowkin/mar.ogg
 
@@ -250,6 +254,10 @@
       path: /Audio/_Goobstation/Voice/gulpexotic.ogg
     Surprised: # Goob
       path: /Audio/_Goobstation/Voice/surprised.ogg
+    Hum: # Goob
+      collection: MaleHums
+    Sniff: # Goob
+      path: /Audio/_WF/Wolfmed/Emotes/sniff_male1.ogg
     Sigh: # Goob
       collection: MaleSigh
     Cough: # Goob
@@ -278,7 +286,6 @@
       collection: MaleSneezes
     Snore: # Goob
       collection: Snores
-
     Mars: # jamboree - juice that makes you mar
       path: /Audio/_EinsteinEngines/Voice/Shadowkin/mar.ogg
 
@@ -317,6 +324,10 @@
       path: /Audio/_Goobstation/Voice/gulpexotic.ogg
     Surprised: # Goob
       path: /Audio/_Goobstation/Voice/surprised.ogg
+    Hum: # Goob
+      collection: FemaleHums
+    Sniff: # Goob
+      path: /Audio/_WF/Wolfmed/Emotes/sniff_female1.ogg
     Sigh: # Goob
       collection: FemaleSigh
     Cough: # Goob
@@ -401,6 +412,10 @@
       path: /Audio/_EinsteinEngines/Voice/Shadowkin/mar.ogg
     Surprised: # Goob
       path: /Audio/_Goobstation/Voice/surprised.ogg
+    Hum: # Goob
+      collection: MaleHums
+    Sniff: # Goob
+      path: /Audio/_WF/Wolfmed/Emotes/sniff_male1.ogg
   params:
     variation: 0.125
 
@@ -457,6 +472,10 @@
       path: /Audio/_Goobstation/Voice/gulpexotic.ogg
     Surprised: # Goob
       path: /Audio/_Goobstation/Voice/surprised.ogg
+    Hum: # Goob
+      collection: FemaleHums
+    Sniff: # Goob
+      path: /Audio/_WF/Wolfmed/Emotes/sniff_female1.ogg
   params:
     variation: 0.125
 
@@ -516,6 +535,10 @@
       path: /Audio/_EinsteinEngines/Voice/Shadowkin/mar.ogg
     Surprised: # Goob
       path: /Audio/_Goobstation/Voice/surprised.ogg
+    Hum: # Goob
+      collection: MaleHums
+    Sniff: # Goob
+      path: /Audio/_WF/Wolfmed/Emotes/sniff_male1.ogg
     Click: #imp
       collection: VoxClick
     Chitter: #imp
@@ -563,6 +586,10 @@
       path: /Audio/_Goobstation/Voice/gulpexotic.ogg
     Surprised: # Goob
       path: /Audio/_Goobstation/Voice/surprised.ogg
+    Hum: # Goob
+      collection: MaleHums
+    Sniff: # Goob
+      path: /Audio/_WF/Wolfmed/Emotes/sniff_male1.ogg
     Crying: #goob
       collection: Dionacry
     Whistle: #goob
@@ -616,6 +643,10 @@
       path: /Audio/_Goobstation/Voice/surprised.ogg
     Gulp: # Goob
       path: /Audio/_Goobstation/Voice/gulpexotic.ogg
+    Hum: # Goob
+      collection: MaleHums
+    Sniff: # Goob
+      path: /Audio/_WF/Wolfmed/Emotes/sniff_male1.ogg
     Belch: # Frontier
       collection: Belch # Frontier
     Cough: # Goob
@@ -778,6 +809,10 @@
       path: /Audio/_Goobstation/Voice/gulpexotic.ogg
     Surprised: # Goob
       path: /Audio/_Goobstation/Voice/surprised.ogg
+    Hum: # Goob
+      collection: MaleHums
+    Sniff: # Goob
+      path: /Audio/_WF/Wolfmed/Emotes/sniff_male1.ogg
     RobotBeep:
       collection: RobotBeeps
     Yawn:
@@ -830,6 +865,10 @@
       path: /Audio/_Goobstation/Voice/gulpexotic.ogg
     Surprised: # Goob
       path: /Audio/_Goobstation/Voice/surprised.ogg
+    Hum: # Goob
+      collection: MaleHums
+    Sniff: # Goob
+      path: /Audio/_WF/Wolfmed/Emotes/sniff_male1.ogg
     RobotBeep:
       collection: RobotBeeps
     Yawn:
@@ -882,6 +921,10 @@
       path: /Audio/_Goobstation/Voice/gulpexotic.ogg
     Surprised: # Goob
       path: /Audio/_Goobstation/Voice/surprised.ogg
+    Hum: # Goob
+      collection: FemaleHums
+    Sniff: # Goob
+      path: /Audio/_WF/Wolfmed/Emotes/sniff_female1.ogg
     RobotBeep:
       collection: RobotBeeps
     Yawn:
@@ -1214,6 +1257,14 @@
       collection: WawaDeath
     Mars: # jamboree - juice that makes you mar
       path: /Audio/_EinsteinEngines/Voice/Shadowkin/mar.ogg
+    Hum: # Goob
+      collection: MaleHums
+    Sniff: # Goob
+      path: /Audio/_WF/Wolfmed/Emotes/sniff_male1.ogg
+    Gulp: # Goob
+      path: /Audio/_Goobstation/Voice/gulpexotic.ogg
+    Surprised: # Goob
+      path: /Audio/_Goobstation/Voice/surprised.ogg
 
 - type: emoteSounds #goob edit
   id: FeroxiBodyEmotes

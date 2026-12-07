@@ -553,7 +553,7 @@
   id: Hum
   name: chat-emote-name-hum
   category: Vocal
-  icon: Interface/Emotes/whistle.png
+  icon: _Jamboree/Interface/Emotes/hum.png #Jamboree, is changed cause the previous is both a lazy and confusing solution. No shade but it's the truth.
   whitelist:
     components:
     - Vocal
@@ -572,7 +572,7 @@
   id: Sniff
   name: chat-emote-name-sniff
   category: Vocal
-  icon: Interface/Emotes/sigh.png
+  icon: _Jamboree/Interface/Emotes/sniff.png #Jamboree, is changed cause the previous is both a lazy and confusing solution. No shade but it's the truth.
   whitelist:
     components:
     - Vocal

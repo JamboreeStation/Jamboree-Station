@@ -53,3 +53,11 @@
     sprite: /Textures/_Jamboree/Interface/Misc/language_icons.rsi
     state: umamese
   jobName: language-icon-umamese
+
+- type: jobIcon
+  parent: LanguageIcon
+  id: LanguageIconAllulan
+  icon:
+    sprite: /Textures/_Jamboree/Interface/Misc/language_icons.rsi
+    state: allulan
+  jobName: language-icon-allulan
