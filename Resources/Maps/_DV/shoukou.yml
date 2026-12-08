@@ -4,8 +4,8 @@ meta:
   engineVersion: 293.0.4
   forkId: ""
   forkVersion: ""
-  time: 12/05/2026 05:40:35
-  entityCount: 15043
+  time: 12/06/2026 08:53:57
+  entityCount: 15051
 maps:
 - 1
 grids:
@@ -32382,6 +32382,13 @@ entities:
       enabled: False
     - type: Foldable
       folded: True
+- proto: ChairPilotSeat
+  entities:
+  - uid: 15044
+    components:
+    - type: Transform
+      parent: 2
+      pos: 52.5,-32.5
 - proto: ChairRitual
   entities:
   - uid: 4633
@@ -34025,11 +34032,6 @@ entities:
     - type: Transform
       parent: 2
       pos: 38.5,-30.5
-  - uid: 4903
-    components:
-    - type: Transform
-      parent: 2
-      pos: 52.5,-32.5
   - uid: 6159
     components:
     - type: Transform
@@ -34047,6 +34049,42 @@ entities:
       parent: 2
       rot: 1.5707963267948966 rad
       pos: 54.5,-28.5
+  - uid: 15045
+    components:
+    - type: Transform
+      parent: 2
+      rot: 1.5707963267948966 rad
+      pos: 50.5,-33.5
+  - uid: 15046
+    components:
+    - type: Transform
+      parent: 2
+      rot: 1.5707963267948966 rad
+      pos: 50.5,-34.5
+  - uid: 15047
+    components:
+    - type: Transform
+      parent: 2
+      rot: 1.5707963267948966 rad
+      pos: 50.5,-35.5
+  - uid: 15048
+    components:
+    - type: Transform
+      parent: 2
+      rot: -1.5707963267948966 rad
+      pos: 54.5,-35.5
+  - uid: 15049
+    components:
+    - type: Transform
+      parent: 2
+      rot: -1.5707963267948966 rad
+      pos: 54.5,-34.5
+  - uid: 15050
+    components:
+    - type: Transform
+      parent: 2
+      rot: -1.5707963267948966 rad
+      pos: 54.5,-33.5
 - proto: CommandmentCircuitBoard
   entities:
   - uid: 14436
@@ -80051,6 +80089,11 @@ entities:
     - type: Transform
       parent: 2
       pos: 19.5,-29.5
+  - uid: 15051
+    components:
+    - type: Transform
+      parent: 2
+      pos: 14.5,-28.5
 - proto: SpawnPointQuartermaster
   entities:
   - uid: 11171
@@ -80330,6 +80373,11 @@ entities:
     - type: Transform
       parent: 2
       pos: -35.5,-4.5
+  - uid: 4903
+    components:
+    - type: Transform
+      parent: 2
+      pos: 52.5,-36.5
   - uid: 11159
     components:
     - type: Transform

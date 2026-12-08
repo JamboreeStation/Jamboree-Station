@@ -26,7 +26,10 @@
   coloring:
     default:
       type:
-        !type:SimpleColoring
+        !type:CategoryColoring
+          category: Hair
+      fallbackTypes:
+        - !type:SimpleColoring
           color: "#FFFFFF"
   sprites:
   - sprite: _Goobstation/Mobs/Customization/yowie_fur.rsi
@@ -40,7 +43,10 @@
   coloring:
     default:
       type:
-        !type:SimpleColoring
+        !type:CategoryColoring
+          category: Hair
+      fallbackTypes:
+        - !type:SimpleColoring
           color: "#FFFFFF"
   sprites:
   - sprite: _Goobstation/Mobs/Customization/yowie_fur.rsi
@@ -54,7 +60,10 @@
   coloring:
     default:
       type:
-        !type:SimpleColoring
+        !type:CategoryColoring
+          category: Hair
+      fallbackTypes:
+        - !type:SimpleColoring
           color: "#FFFFFF"
   sprites:
   - sprite: _Goobstation/Mobs/Customization/yowie_fur.rsi
@@ -68,7 +77,10 @@
   coloring:
     default:
       type:
-        !type:SimpleColoring
+        !type:CategoryColoring
+          category: Hair
+      fallbackTypes:
+        - !type:SimpleColoring
           color: "#FFFFFF"
   sprites:
   - sprite: _Goobstation/Mobs/Customization/yowie_fur.rsi
@@ -82,7 +94,10 @@
   coloring:
     default:
       type:
-        !type:SimpleColoring
+        !type:CategoryColoring
+          category: Hair
+      fallbackTypes:
+        - !type:SimpleColoring
           color: "#FFFFFF"
   sprites:
   - sprite: _Goobstation/Mobs/Customization/yowie_fur.rsi
@@ -96,7 +111,10 @@
   coloring:
     default:
       type:
-        !type:SimpleColoring
+        !type:CategoryColoring
+          category: Hair
+      fallbackTypes:
+        - !type:SimpleColoring
           color: "#FFFFFF"
   sprites:
   - sprite: _Goobstation/Mobs/Customization/yowie_fur.rsi
@@ -110,7 +128,10 @@
   coloring:
     default:
       type:
-        !type:SimpleColoring
+        !type:CategoryColoring
+          category: Hair
+      fallbackTypes:
+        - !type:SimpleColoring
           color: "#FFFFFF"
   sprites:
   - sprite: _Goobstation/Mobs/Customization/yowie_fur.rsi
@@ -124,7 +145,10 @@
   coloring:
     default:
       type:
-        !type:SimpleColoring
+        !type:CategoryColoring
+          category: Hair
+      fallbackTypes:
+        - !type:SimpleColoring
           color: "#FFFFFF"
   sprites:
   - sprite: _Goobstation/Mobs/Customization/yowie_fur.rsi
@@ -138,7 +162,10 @@
   coloring:
     default:
       type:
-        !type:SimpleColoring
+        !type:CategoryColoring
+          category: Hair
+      fallbackTypes:
+        - !type:SimpleColoring
           color: "#FFFFFF"
   sprites:
   - sprite: _Goobstation/Mobs/Customization/yowie_fur.rsi
