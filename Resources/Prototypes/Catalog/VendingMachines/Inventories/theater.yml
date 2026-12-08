@@ -26,6 +26,8 @@
     ClothingHeadSailorCap: 1 #imp
     ClothingNeckSailorAscot: 1 #imp
     ClothingUniformSailorSuit: 1 #imp
+    ClothingHeadHatWrestlingMaskLuchaRed: 1 #DV
+    ClothingHeadHatWrestlingMaskLuchaBlue: 1 #DV
     ClothingEyesWrestlerMaskDomino: 2 #DV, switching the suspicious criminal mask for the domino mask since it has more applicability
     ClothingUniformBurglarJumpsuit: 1 #imp
     ClothingHeadDevilHorns: 1 #imp

@@ -1,0 +1,37 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later AND MIT
+
+- type: entity
+  parent: [ClothingBeltChampion, BaseCentcommContraband]
+  id: ClothingBeltNTChampion
+  name: nanotrasen champion belt
+  suffix: DO NOT MAP
+  description: A plastititanium belt made for Central Command's subsect of elite wrestlers. You can almost hear the crowd chanting your name.
+  components:
+  - type: Sprite
+    sprite: _Omu/Clothing/Belt/intercontinentalchampion.rsi
+  - type: Clothing
+    sprite: _Omu/Clothing/Belt/intercontinentalchampion.rsi
+  - type: Tag
+    tags:
+    - WhitelistChameleon
+  - type: Armor
+    coverage:
+    - Chest
+    - Groin
+    modifiers:
+      coefficients:
+        Blunt: 0.35
+        Slash: 0.35
+        Piercing: 0.3
+        Heat: 0.45
+        Radiation: 0.2
+        Caustic: 0.4
+  - type: StaminaResistance
+    damageCoefficient: 0.5
+  - type: SteelChairSummon
+  - type: GrantWrestling
+    requireOpponentBelt: false
+    equipSound:
+      path: /Audio/_Omu/Effects/Wrestling/crowd_cheer.ogg
+      params:
+        volume: -4
