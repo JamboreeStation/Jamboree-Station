@@ -8,9 +8,9 @@
   description: A plastititanium belt made for Central Command's subsect of elite wrestlers. You can almost hear the crowd chanting your name.
   components:
   - type: Sprite
-    sprite: _Omu/Clothing/Belt/intercontinentalchampion.rsi
+    sprite: _Jamboree/Clothing/Belt/ntchampion.rsi
   - type: Clothing
-    sprite: _Omu/Clothing/Belt/intercontinentalchampion.rsi
+    sprite: _Jamboree/Clothing/Belt/ntchampion.rsi
   - type: Tag
     tags:
     - WhitelistChameleon
