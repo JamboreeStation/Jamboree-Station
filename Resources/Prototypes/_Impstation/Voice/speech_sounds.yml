@@ -6,3 +6,12 @@
     path: /Audio/_Impstation/Animals/pleebnar_speak.ogg
   exclaimSound:
     path: /Audio/_Impstation/Animals/pleebnar_speak.ogg
+
+- type: speechSounds
+  id: Allulalo
+  saySound:
+    path: /Audio/_Impstation/Allulalo/allulalo_say.ogg
+  askSound:
+    path: /Audio/_Impstation/Allulalo/allulalo_ask.ogg
+  exclaimSound:
+    path: /Audio/_Impstation/Allulalo/allulalo_exclaim.ogg

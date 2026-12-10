@@ -1,7 +1,7 @@
 - type: emote
   id: Blink
   name: chat-emote-name-blink
-  icon: Interface/Emotes/blink.png
+  icon: _Jamboree/Interface/Emotes/blink.png #Jamboree
   chatMessages: ["chat-emote-msg-blink"]
   chatTriggers:
   - blink

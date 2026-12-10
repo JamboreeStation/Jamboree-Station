@@ -8,7 +8,7 @@
 - type: entity
   parent: BaseSubdermalImplant
   id: BruinTranslatorImplant
-  name: cheval translator implant
+  name: bruin translator implant
   description: An implant giving the ability to understand and speak Bruin, the language of Ursine.
   categories: [ HideSpawnMenu ]
   components:
@@ -30,3 +30,16 @@
     - Umamese
     spoken:
     - Umamese
+
+- type: entity
+  parent: BaseSubdermalImplant
+  id: AllulanTranslatorImplant
+  name: allulan translator implant
+  description: Provides you the ability to speak and understand Allulan, the language of the Allulalo. What a mouthful!
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: TranslatorImplant
+    understood:
+    - Allulan #jamboree
+    spoken:
+    - Allulan #jamboree

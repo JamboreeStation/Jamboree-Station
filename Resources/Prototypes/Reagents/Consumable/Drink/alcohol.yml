@@ -175,6 +175,7 @@
           - Yowie  # Goobstation - Yowie
           - Cybernetic # Shitmed - Cybernetic Organs
           - Oni # Goobstation, fixes Oni taking base ethanol poisoning on top of their specific ethanol poisoning
+          - Allulalo #Jamboree/Omu
           inverted: true
         damage:
           types:
@@ -239,6 +240,10 @@
         - !type:ReagentCondition
           reagent: Ethanol
           min: 12
+        - !type:MetabolizerTypeCondition
+          type:
+          - Allulalo #Jamboree/Omu
+          inverted: true
         # dwarves immune to vomiting from alcohol
         - !type:MetabolizerTypeCondition
           type:
@@ -248,6 +253,19 @@
           inverted: true
       - !type:Drunk
         boozePower: 2
+        conditions:
+        - !type:MetabolizerTypeCondition
+          type:
+          - Allulalo #Jamboree/Omu
+          inverted: true
+      - !type:SatiateThirst #Jamboree/OMU
+        factor: 4
+        conditions:
+        - !type:MetabolizerTypeCondition
+          type:
+          - Allulalo #Jamboree/Omu
+          inverted: false
+
 
 - type: reagent
   id: Gin
@@ -2601,6 +2619,11 @@
       effects:
       - !type:Drunk
         boozePower: 10
+        conditions:
+        - !type:MetabolizerTypeCondition
+          type:
+          - Allulalo #Jamboree/Omu
+          inverted: true
       - !type:HealthChange
         conditions:
         - !type:ReagentCondition
@@ -2612,6 +2635,7 @@
           - Yowie # Goobstation
           - Cybernetic # Shitmed - Cybernetic Organs
           - Oni # DeltaV - Oni are our heavy drinkers
+          - Allulalo #Jamboree/Omu
           inverted: true
         damage:
           types:
@@ -2640,4 +2664,5 @@
           - Yowie # Goobstation
           - Cybernetic # Shitmed - Cybernetic Organs
           - Oni # DeltaV - Oni are our heavy drinkers
+          - Allulalo #Jamboree
           inverted: true

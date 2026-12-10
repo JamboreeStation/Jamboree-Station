@@ -651,6 +651,7 @@
       - Mouse # Rodentia Language
       - Umamese #Jamboree, Gingerbread language
       - Bruin #Jamboree, Ursine Language
+      - Allulan #Jamboree, Allulalo Language
     understands:
       - TauCetiBasic # Common Languages -
       - SolCommon # Human and Dwarf Language and Trait
@@ -688,6 +689,7 @@
       - Mouse # Rodentia Language
       - Umamese #Jamboree, Gingerbread language
       - Bruin #Jamboree, Ursine Language
+      - Allulan #Jamboree, Allulalo Language
   - type: SpeechSynthesis # Corvax-Frontier-Barks
     voice: Borg
 

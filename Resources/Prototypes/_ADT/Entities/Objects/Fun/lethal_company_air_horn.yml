@@ -1,7 +1,7 @@
 - type: entity
   parent: BaseItem
   id: LethalCompanyAirHorn
-  name: air horn #rebuilding this from scratch so gotta change everything. sorry gamer
+  name: air horn #rebuilding this from scratch so gotta change everything. sorry gamer.
   description: A simple airhorn. It is said to be one of the main tools of the trade by Nanotrasen's contracted scavenger force, but nobody is a hundred percent sure...
   components:
   - type: Sprite

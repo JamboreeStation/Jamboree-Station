@@ -28,6 +28,7 @@
       accent: dwarf
     - type: CheeseAccent # goob edit
     - type: BoganAccent # goob edit
+#    - type: AllulaloAccent # Imp
     - type: GoblinAccent # Frontier
     - type: AnomalocaridAccent #Impstation
 

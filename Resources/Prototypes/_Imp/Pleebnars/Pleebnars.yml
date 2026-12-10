@@ -136,9 +136,9 @@
         Blunt: 0.1
   - type: Vocal
     sounds:
-      Male: AnimalSlime
-      Female: AnimalSlime
-      Unsexed: AnimalSlime
+      Male: Pleebnar #Jamboree
+      Female: Pleebnar #Jamboree
+      Unsexed: Pleebnar #Jamboree
     wilhelmProbability: 0.001
   # TODO: Remove CombatMode when Prototype Composition is added
   - type: CombatMode

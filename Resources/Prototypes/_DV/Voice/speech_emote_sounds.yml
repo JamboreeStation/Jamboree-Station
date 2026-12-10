@@ -105,11 +105,14 @@
     Hew:
       collection: Hew
 # Goobstation end
-
     Quack: # Goob
       collection: HarpyQuacks
     Snore: # Goob
       collection: Snores
+    Hum: # Goob
+      collection: FemaleHums
+    Sniff: # Goob
+      path: /Audio/_WF/Wolfmed/Emotes/sniff_female1.ogg
 
 - type: emoteSounds
   id: SoundsHarpyMale
@@ -216,12 +219,14 @@
     Hew:
       collection: Hew
 # Goobstation End
-
-
     Quack: # Goob
       collection: HarpyQuacks
     Snore: # Goob
       collection: Snores
+    Hum: # Goob
+      collection: MaleHums
+    Sniff: # Goob
+      path: /Audio/_WF/Wolfmed/Emotes/sniff_male1.ogg
 
 - type: emoteSounds
   id: FemaleVulpkanin
@@ -284,6 +289,10 @@
       path: /Audio/_DV/Voice/Kitsune/fox_squeal1.ogg
     Mars: # jamboree - juice that makes you mar
       path: /Audio/_EinsteinEngines/Voice/Shadowkin/mar.ogg
+    Hum: # Goob
+      collection: FemaleHums
+    Sniff: # Goob
+      path: /Audio/_WF/Wolfmed/Emotes/sniff_female1.ogg
 
 - type: emoteSounds
   id: MaleVulpkanin
@@ -346,6 +355,10 @@
       path: /Audio/_DV/Voice/Kitsune/fox_squeal1.ogg
     Mars: # jamboree - juice that makes you mar
       path: /Audio/_EinsteinEngines/Voice/Shadowkin/mar.ogg
+    Hum: # Goob
+      collection: MaleHums
+    Sniff: # Goob
+      path: /Audio/_WF/Wolfmed/Emotes/sniff_male1.ogg
 
 - type: emoteSounds
   id: MobDog
@@ -414,6 +427,10 @@
       collection: LagomorphSqueaks
     Mars: # jamboree - juice that makes you mar
       path: /Audio/_EinsteinEngines/Voice/Shadowkin/mar.ogg
+    Hum: # Goob
+      collection: MaleHums
+    Sniff: # Goob
+      path: /Audio/_WF/Wolfmed/Emotes/sniff_male1.ogg
 
 - type: emoteSounds
   id: FemaleRodentia
@@ -464,6 +481,10 @@
       collection: LagomorphSqueaks
     Mars: # jamboree - juice that makes you mar
       path: /Audio/_EinsteinEngines/Voice/Shadowkin/mar.ogg
+    Hum: # Goob
+      collection: FemaleHums
+    Sniff: # Goob
+      path: /Audio/_WF/Wolfmed/Emotes/sniff_female1.ogg
 
 - type: emoteSounds
   id: UnisexChitinid
@@ -508,6 +529,10 @@
       path: /Audio/_Goobstation/Voice/surprised.ogg
     Mars: # jamboree - juice that makes you mar
       path: /Audio/_EinsteinEngines/Voice/Shadowkin/mar.ogg
+    Hum: # Goob
+      collection: MaleHums
+    Sniff: # Goob
+      path: /Audio/_WF/Wolfmed/Emotes/sniff_male1.ogg
 
 - type: emoteSounds
   id: FemaleFeroxi
@@ -552,6 +577,10 @@
       path: /Audio/_Goobstation/Voice/surprised.ogg
     Mars: # jamboree - juice that makes you mar
       path: /Audio/_EinsteinEngines/Voice/Shadowkin/mar.ogg
+    Hum: # Goob
+      collection: FemaleHums
+    Sniff: # Goob
+      path: /Audio/_WF/Wolfmed/Emotes/sniff_female1.ogg
 
 - type: emoteSounds
   id: MaleFeroxi
@@ -596,3 +625,7 @@
       path: /Audio/_Goobstation/Voice/surprised.ogg
     Mars: # jamboree - juice that makes you mar
       path: /Audio/_EinsteinEngines/Voice/Shadowkin/mar.ogg
+    Hum: # Goob
+      collection: MaleHums
+    Sniff: # Goob
+      path: /Audio/_WF/Wolfmed/Emotes/sniff_male1.ogg

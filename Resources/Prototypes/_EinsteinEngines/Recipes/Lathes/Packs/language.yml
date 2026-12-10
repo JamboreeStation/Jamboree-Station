@@ -24,6 +24,7 @@
   - BieselEckeckyikTranslator # omu thaven port from gds
   - BruinTranslator #Jamboree
   - UmameseTranslator #Jamboree
+  - AllulanTranslator #Jamboree
 
 - type: latheRecipePack
   id: TranslatorImplanters
@@ -51,3 +52,4 @@
   - BieselEckeckyikTranslatorImplanter # omu thaven port from gds
   - BruinTranslatorImplanter #Jamboree
   - UmameseTranslatorImplanter #Jamboree
+  - AllulanTranslatorImplanter #Jamboree

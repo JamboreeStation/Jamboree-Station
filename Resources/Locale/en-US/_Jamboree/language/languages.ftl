@@ -36,6 +36,13 @@ language-Bureaucratic-description =
     Every sentence is a form that somebody, somewhere, is contractually obliged to process. It is said that a fluent
     Bureaucratic speaker can lose an entire department in a single paragraph.
 
+language-Allulan-name = Allulan
+chat-language-Allulan-name = Allulan
+language-Allulan-description =
+    The language of the Allulalo, a species of small saurians. It involves a lot of clicking and rolling of "r"s, which can be found even when an
+    Allulalo is speaking another language. There are many social cliques who adopt this language as a way to seem "fun at parties."
+
+
 # Language icon names, when you hover over the icon in the chat!
 language-icon-bruin = Bruin
 language-icon-umamese = Umamese
@@ -43,3 +50,4 @@ language-icon-sovblov = Sovblov
 language-icon-spessnish = Spessnish
 language-icon-hegemonic = Hegemonic
 language-icon-Bureaucratic = Bureaucratic
+language-icon-Allulan = Allulan

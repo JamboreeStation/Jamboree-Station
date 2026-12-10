@@ -32,10 +32,11 @@
     - Chitinid # DeltaV
     - Shadowkin
     - Goblin # Frontier
-    - Avali # Starlight
+#    - Avali # Starlight
     - Thaven # Impstation
     - Anomalocarid #Impstation
     - Ursine #Jamboree/ADT
+#    - Allulalo # Imp
 
 # Goobstation start
 - type: loadoutEffectGroup

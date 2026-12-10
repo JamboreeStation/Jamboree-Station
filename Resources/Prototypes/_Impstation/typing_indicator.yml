@@ -22,7 +22,7 @@
   typingState: anom
   idleState: anomidle
   offset: -0.3, 0.6
-  
+
 - type: typingIndicator
   id: kodepiia
   spritePath: /Textures/_Impstation/Effects/speech.rsi
@@ -53,7 +53,7 @@
   typingState: allulalo
   idleState: allulalo-idle
   offset: -0.45, 0.35
-  
+
 - type: typingIndicator
   id: Ungu
   spritePath: /Textures/_Impstation/Effects/speech.rsi

@@ -76,13 +76,13 @@
     speechVerb: Arachnid
     speechSounds: Arachnid
     allowedEmotes: ['GoblinThroatSinging','Chitter'] # imp
-#  - type: TooShortForUI
-#    blacklist:
-#      components:
-#      - TooShortForUIBlacklist
-#    whitelist:
-#      components:
-#      - TooShortForUIWhitelist
+  - type: TooShortForUI
+    blacklist:
+      components:
+      - TooShortForUIBlacklist
+    whitelist:
+      components:
+      - TooShortForUIWhitelist
   - type: MeleeWeapon
     attackRate: 1
     soundHit:
