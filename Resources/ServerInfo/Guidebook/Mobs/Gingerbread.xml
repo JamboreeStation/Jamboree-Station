@@ -15,11 +15,11 @@ SPDX-License-Identifier: AGPL-3.0-or-later
     <GuideEntityEmbed Entity="MobGingerbread" Caption=""/>
   </Box>
 
-  Cookies are a species of sentient confectionary. They have sugar for blood, and can be butchered for cookies. Being made of dough, they weigh half as much as species made of flesh.
+  Cookies are a species of sentient confectionary, and can be butchered for cookies. Being made of dough, they weigh half as much as species made of flesh.
 
   ## Damage stats
 
-  Thanks to their anomalous sugar-based biology, Cookies have sugar instead of blood, and can restore blood by
+  Thanks to their anomalous sugar-based biology, Cookies have butter and sugar instead of blood, and can restore blood by
   eating candies and other sugary foods. Their organs are made of candy, and they don't need to eat or drink. They also take 30% less [color=red]Heat[/color] damage, 20% less [color=cornflowerblue]Shock[/color] damage and are immune to cold weather damage!
   However, others might be tempted to butcher or eat their corpses for a source of delicious, sugary delight...
 
@@ -41,6 +41,9 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 
   The origin of the Cookie-kind is almost entirely unknown, with it only being known they have strange ties to the mysterious Santa Claus.
   Whether it be magic, nanobots, or way too much cognizine, one thing is for certain known about the Cookie people... they taste really good.
+  Their delicious taste led to many of the early societies of Cookies to be wiped out by barbaric invaders who could not resist the call of
+  their sweet tooth. Though this would lead to some Cookie societies taking on dictatorial leans, it did also lead to the Cookie population
+  able to rebuild enough to become widespread throughout the sector.
 
 
 </Document>
