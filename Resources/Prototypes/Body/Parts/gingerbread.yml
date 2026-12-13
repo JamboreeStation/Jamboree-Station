@@ -39,7 +39,7 @@
   - type: FlavorProfile
     flavors:
       - sweet
-  - type: Food
+  - type: Edible
 
 - type: entity
   id: ChestGingerbread

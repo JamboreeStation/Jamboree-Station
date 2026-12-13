@@ -18,11 +18,13 @@
   - type: Damageable
     damageContainer: Biological
     damageModifierSet: Gingerbread
-  - type: Temperature
   - type: TemperatureDamage
     coldDamage:
       types:
-        Cold: 0.0 #per second, scales with temperature & other constants
+        Cold: 0.0
+    heatDamage:
+      types:
+        Heat: 0.7
   - type: LanguageKnowledge # Einstein Engines - Languages
     speaks:
     - TauCetiBasic
@@ -106,8 +108,7 @@
   - type: FlavorProfile
     flavors:
       - sweet
-      - peppery
-  - type: Food
+  - type: Edible
     requireDead: true
   - type: SolutionContainerManager
     solutions:
