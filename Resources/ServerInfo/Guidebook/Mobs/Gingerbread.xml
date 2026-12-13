@@ -9,21 +9,21 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 -->
 
 <Document>
-  # Gingerbread
+  # Cookie
 
   <Box>
     <GuideEntityEmbed Entity="MobGingerbread" Caption=""/>
   </Box>
 
-  Gingerbreads are a species of sentient confectionary. They have sugar for blood, and can be butchered for cookies. Being made of dough, they weigh half as much as species made of flesh.
+  Cookies are a species of sentient confectionary. They have sugar for blood, and can be butchered for cookies. Being made of dough, they weigh half as much as species made of flesh.
 
   ## Damage stats
 
-  Gingerbreads take 3x less fire damage than Humans, do not take Asphyxiation (though they still breathe and are uncomfortable without oxygen), Bloodloss (though again, are uncomfortable without sugar) and Cold damage (though are slowed down by cold), but take 1.5x more Blunt damage and take a lot of Heat damage from being exposed to water externally.
+  Cookies take 3x less fire damage than Humans, do not take Asphyxiation (though they still breathe and are uncomfortable without oxygen), Bloodloss (though again, are uncomfortable without sugar) and Cold damage (though are slowed down by cold), but take 1.5x more Blunt damage and take a lot of Heat damage from being exposed to water externally.
 
- ## Gingerbread Naming Conventions
+ ## Cookie Naming Conventions
 
-  Gingerbread name conventions typically use just a singular name which often
+  Cookie name conventions typically use just a singular name which often
   refers to an descriptor, flavor, or type of desert.
   - [color=#449944]Acceptable:[/color] Crunch
   - [color=#449944]Acceptable:[/color] S'more
@@ -34,8 +34,8 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 
   ## Lore
 
-  The origin of the Gingerbread kind is almost entirely unknown, with it only being known they tend to make their appearance during times of wintery cheer. Whether it be magic, nanobots, or way too much cognizine, one thing
-  is for certain known about the Gingerbread people... they taste really good.
+  The origin of the Cookie-kind is almost entirely unknown, with it only being known they have strange ties to the mysterious Santa Claus.
+  Whether it be magic, nanobots, or way too much cognizine, one thing is for certain known about the Cookie people... they taste really good.
 
 
 </Document>

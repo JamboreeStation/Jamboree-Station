@@ -5,5 +5,6 @@
 #
 # SPDX-License-Identifier: AGPL-3.0-or-later
 
-species-name-gingerbread = Gingerbread
+# Jamboree, renaming species from "Gingerbread" to "Cookie"
+species-name-gingerbread = Cookie
 gingerbread-hurt-by-water-popup = The water melts some of you away!
