@@ -305,8 +305,8 @@ BenchPewRight: null
 #BenchSofaCorpLeft: null # Goob edit
 #BenchSofaCorpMiddle: null # Goob edit
 #BenchSofaCorpRight: null # Goob edit
-BenchSofaLeft: null
-BenchSofaRight: null
+#BenchSofaLeft: null
+#BenchSofaRight: null
 BenchSteelLeft: null
 BenchSteelMiddle: null
 BenchSteelRight: null
