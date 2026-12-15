@@ -18,13 +18,6 @@
   - type: Damageable
     damageContainer: Biological
     damageModifierSet: Gingerbread
-  - type: TemperatureDamage
-    coldDamage:
-      types:
-        Cold: 0.0
-    heatDamage:
-      types:
-        Heat: 0.7
   - type: LanguageKnowledge # Einstein Engines - Languages
     speaks:
     - TauCetiBasic
@@ -73,13 +66,15 @@
         visualType: Large
         messages: [ "gingerbread-hurt-by-water-popup" ]
         probability: 0.25
-  - type: Temperature
+  - type: TemperatureDamage
+    heatDamageThreshold: 325
+    coldDamageThreshold: 230 #Lower than base
     coldDamage:
       types:
-        Cold: 0.0
+        Cold : 0.0 #per second, scales with temperature & other constants
     heatDamage:
       types:
-        Heat: 0.7
+        Heat : 0.7 # Goob edit #per second, scales with temperature & other constants
   - type: Flammable
     damage:
       types:
