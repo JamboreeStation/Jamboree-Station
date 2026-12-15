@@ -1,0 +1,376 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# TG Posters
+
+- type: entity
+  parent: PosterBase
+  id: PosterLegitJamboreeBeeKind
+  name: "Bee Kind"
+  description: "A poster made by a popular Apid artist known for their puns. They've made some good ones such as 'Bee Positive!' and 'Bee-lieve!'"
+  components:
+  - type: Sprite
+    sprite: _Jamboree/Structures/Wallmounts/posters.rsi
+    state: tg_poster_beekind
+
+- type: entity
+  parent: PosterBase
+  id: PosterLegitJamboreeDolphin
+  name: "Whimsical Dolphin Poster"
+  description: "A poster depicting a dolphin leaping up. Contrary to most dolphins, this one is not pure evil. It simply wants to be a part of your symphony."
+  components:
+  - type: Sprite
+    sprite: _Jamboree/Structures/Wallmounts/posters.rsi
+    state: tg_poster_dolphin
+
+- type: entity
+  parent: PosterBase
+  id: PosterLegitJamboreeDream
+  name: "Dream Poster"
+  description: "A poster commissioned by a famous Thaven artist. Though it isn't readily visible, the letters appear to be made out of multiple series of overlapping words."
+  components:
+  - type: Sprite
+    sprite: _Jamboree/Structures/Wallmounts/posters.rsi
+    state: tg_poster_dream
+
+- type: entity
+  parent: PosterBase
+  id: PosterLegitJamboreeHeart
+  name: "Heart Poster"
+  description: "A poster for Season 94 of the anime 'Steal My Sapphire Heart!', which has been considered to be the most popular romantic comedy of the year. Will Hiroshi and Sapphire X finally seal the deal? Probably not!"
+  components:
+  - type: Sprite
+    sprite: _Jamboree/Structures/Wallmounts/posters.rsi
+    state: tg_poster_heart
+
+- type: entity
+  parent: PosterBase
+  id: PosterLegitJamboreeMoffuchi
+  name: "Moffuchi's Pizza"
+  description: "A poster advertising Moffuchi's Pizza, a subsidiary of Discount Dan's. Edible for all ages!"
+  components:
+  - type: Sprite
+    sprite: _Jamboree/Structures/Wallmounts/posters.rsi
+    state: tg_poster_moffuchi
+
+- type: entity
+  parent: PosterBase
+  id: PosterContrabandJamboreeSpiderClan
+  name: "Spider Clan Poster"
+  description: "A poster made by the Spider Clan for fans of the Spider Clan. These posters have singlehandedly lead to a lot of the deaths in the kratocracy that is the Spider Clan."
+  components:
+  - type: Sprite
+    sprite: _Jamboree/Structures/Wallmounts/posters.rsi
+    state: tg_poster_ninja
+
+- type: entity
+  parent: PosterBase
+  id: PosterLegitJamboreePizza
+  name: "Pizza Poster"
+  description: "This poster seems to be advertising the concept of Pizza, as there isn't any corporate branding upon it. Is it for a movie? Maybe! Is it a waste of money? Who knows! Is it effective? Yes!"
+  components:
+  - type: Sprite
+    sprite: _Jamboree/Structures/Wallmounts/posters.rsi
+    state: tg_poster_pizza
+
+- type: entity
+  parent: PosterBase
+  id: PosterLegitJamboreeSeaBiscuit
+  name: "Sea Biscuit: The Red Rider"
+  description: "A poster of Sea Biscuit, a horse famous for both being a racing horse and a wrestling horse. This poster was made to hype up the upcoming match against Sea Biscuit's rival, the cowardly War Admiral!"
+  components:
+  - type: Sprite
+    sprite: _Jamboree/Structures/Wallmounts/posters.rsi
+    state: tg_poster_seabiscuit
+
+- type: entity
+  parent: PosterBase
+  id: PosterContrabandJamboreeThunderdome
+  name: "Thunderdome Poster"
+  description: "A poster made for the Syndicate sponsored show 'Thunderdome', where a contestant is dropped into a station with nothing but a pistol and the mission to make sure they are the last one standing. Now that's good television!"
+  components:
+  - type: Sprite
+    sprite: _Jamboree/Structures/Wallmounts/posters.rsi
+    state: tg_poster_thunderdome
+
+- type: entity
+  parent: PosterBase
+  id: PosterLegitJamboreeWarAdmiral
+  name: "War Admiral: The Grey Gutter"
+  description: "A poster of War Admiral, a horse famous for both being a racing horse and a wrestling horse. This poster was made to hype up the upcoming match against War Admiral's rival, the cowardly Sea Biscuit!"
+  components:
+  - type: Sprite
+    sprite: _Jamboree/Structures/Wallmounts/posters.rsi
+    state: tg_poster_waradmiral
+
+# Paradise
+
+- type: entity
+  parent: PosterBase
+  id: PosterLegitJamboreeDiona
+  name: "Root Song"
+  description: "A poster advertising the jazz band 'Root Song', an all diona jazz band. After a traveling jazz band's ship was overtaken by kudzu upon the diona's homeworld, a group of diona sprang on to carry on their music. Though the original band is now gone, these diona carry on their tunes!"
+  components:
+  - type: Sprite
+    sprite: _Jamboree/Structures/Wallmounts/posters.rsi
+    state: paradise_poster_diona
+
+- type: entity
+  parent: PosterBase
+  id: PosterLegitJamboreePlasmaman
+  name: "Dark Purp-L"
+  description: "A poster advertising the all plasmaman band 'Dark Purp-L'. They are pioneers of the genre 'Plasmawave', a genre which uses the ambient sounds of ships and stations. It's gaining a lot of traction with engineers."
+  components:
+  - type: Sprite
+    sprite: _Jamboree/Structures/Wallmounts/posters.rsi
+    state: paradise_poster_plasmaman
+
+- type: entity
+  parent: PosterBase
+  id: PosterContrabandJamboreeSinguloth
+  name: "Knights of Singuloth"
+  description: "A poster depicting a Knight of Singuloth. In the release of Lord Singuloth comes the release of the burdens of all."
+  components:
+  - type: Sprite
+    sprite: _Jamboree/Structures/Wallmounts/posters.rsi
+    state: paradise_poster_singuloth
+
+- type: entity
+  parent: PosterBase
+  id: PosterLegitJamboreeXeeplian
+  name: "Gray Days"
+  description: "A poster advertising the xeeplian emo band known as 'Gray Days'. Their concerts often feature instances of psychic lyrics, leading to awkward silences for many and many tears for fellow Xeeplians from their sorrowful lyrics."
+  components:
+  - type: Sprite
+    sprite: _Jamboree/Structures/Wallmounts/posters.rsi
+    state: paradise_poster_xeeplian
+
+# Goonstation
+
+- type: entity
+  parent: PosterBase
+  id: PosterLegitJamboreeBiodome
+  name: "Biodome"
+  description: "A poster for a horror movie based on the idea of making a theme park with blob samples as the attractions. The director is quoted as saying 'While the things in this movie do go bad, if NanoTrasen did it it would actually work out really good!'"
+  components:
+  - type: Sprite
+    sprite: _Jamboree/Structures/Wallmounts/posters.rsi
+    state: goon_poster_biodome
+
+- type: entity
+  parent: PosterBase
+  id: PosterLegitJamboreeBirdUp
+  name: "Bird Up"
+  description: "A poster for the classic children's film 'Bird Up', a movie which features a talking chicken, a loaded revolver, and the lesson that revenge is a feeling that will only make you feel empty inside."
+  components:
+  - type: Sprite
+    sprite: _Jamboree/Structures/Wallmounts/posters.rsi
+    state: goon_poster_bird_up
+
+- type: entity
+  parent: PosterBase
+  id: PosterLegitJamboreeCapyKing
+  name: "Capy King"
+  description: "A poster for the family film 'Capy King', a story following a capybara who is destined to bring his home into a new Golden Age but keeps having his destiny interupted by his overwhelming urge to chill out."
+  components:
+  - type: Sprite
+    sprite: _Jamboree/Structures/Wallmounts/posters.rsi
+    state: goon_poster_capy_king
+
+- type: entity
+  parent: PosterBase
+  id: PosterLegitJamboreeChangerIII
+  name: "Changer III: Triple Threat"
+  description: "A poster for a horror movie featuring three changelings, an ancient and extinct predator, all trying to hunt down the same person. Only recently was the lead writer found out to be a member of the Neo-Atavist cult, which explains why the story frames the changelings in an almost heroic light."
+  components:
+  - type: Sprite
+    sprite: _Jamboree/Structures/Wallmounts/posters.rsi
+    state: goon_poster_changeriii
+
+- type: entity
+  parent: PosterBase
+  id: PosterLegitJamboreeCleanCash
+  name: "Clean Hands Save Cash"
+  description: "A poster informing the viewer that if NanoTrasen employees do not wash their hands, they will recieve a fee on their paycheck!"
+  components:
+  - type: Sprite
+    sprite: _Jamboree/Structures/Wallmounts/posters.rsi
+    state: goon_poster_clean_hands_cash
+
+- type: entity
+  parent: PosterBase
+  id: PosterLegitJamboreeCleanLives
+  name: "Clean Hands Save Lives"
+  description: "A poster informing the viewer that not washing their hands can put lives on the line, and put a fee on their paycheck!"
+  components:
+  - type: Sprite
+    sprite: _Jamboree/Structures/Wallmounts/posters.rsi
+    state: goon_poster_clean_hands_lives
+
+- type: entity
+  parent: PosterBase
+  id: PosterLegitJamboreeClown
+  name: "Clown the Movie"
+  description: "A poster for an a documentary on the daily lives of clowns paid for and produced on behalf of Honk.Co. There is approximately 1,542 instances of product placement throughout the film's 2 hour runtime."
+  components:
+  - type: Sprite
+    sprite: _Jamboree/Structures/Wallmounts/posters.rsi
+    state: goon_poster_clownjaws
+
+- type: entity
+  parent: PosterBase
+  id: PosterLegitJamboreeCluwne
+  name: "Cluwne XVII: Return of Return of the Honkening Part 2"
+  description: "A poster advertising the most anticipated sequel to the greatest scifi/action/comedy/thriller/horror movie of the century. The series has been praised for how it does something unimaginable: Making the good-guy a bad guy and the bad-guy a good guy."
+  components:
+  - type: Sprite
+    sprite: _Jamboree/Structures/Wallmounts/posters.rsi
+    state: goon_poster_cluwne
+
+- type: entity
+  parent: PosterBase
+  id: PosterLegitJamboreeExploreTheTrench
+  name: "Explore the Trench"
+  description: "A poster for 'Explore the Trench', a first person sandbox game in which you are an explorer who is sent to the deepest trench of the planet Ferox. People have been calling it the perfect adaptation of 'Carps and Crypts 5e' into the video game format!"
+  components:
+  - type: Sprite
+    sprite: _Jamboree/Structures/Wallmounts/posters.rsi
+    state: goon_poster_explore_the_trench
+
+- type: entity
+  parent: PosterBase
+  id: PosterLegitJamboreeGrowFood
+  name: "Grow Food, Not Weed"
+  description: "A poster imploring botanists to grow food instead of narcotics. Statistically it has to have made at least one person grow just food, right?"
+  components:
+  - type: Sprite
+    sprite: _Jamboree/Structures/Wallmounts/posters.rsi
+    state: goon_poster_grow_food
+
+- type: entity
+  parent: PosterBase
+  id: PosterContrabandJamboreeHonkinator
+  name: "The Honkinator"
+  description: "A poster an action film featuring a clown going back in time to indiscriminately prank everyone they could see. Honk.Co, after much pressure by NanoTrasen, signed a deal withe Syndicate to have this movie placed into cirulation in their facilities both as a form of entertainment and to analyze the pranking methods used for their operatives."
+  components:
+  - type: Sprite
+    sprite: _Jamboree/Structures/Wallmounts/posters.rsi
+    state: goon_poster_honkinator
+
+- type: entity
+  parent: PosterBase
+  id: PosterContrabandJamboreeJoin4Boom
+  name: "Join For Boom!"
+  description: "A poster calling the viewer to action to join the Syndicate's Scout Division, highlighting that the Scout Division typically gets to blow up random stuff. Boom."
+  components:
+  - type: Sprite
+    sprite: _Jamboree/Structures/Wallmounts/posters.rsi
+    state: goon_poster_join_4_boom
+
+- type: entity
+  parent: PosterBase
+  id: PosterContrabandJamboreeKeepOrMelt
+  name: "Keep it or MELT"
+  description: "A poster made by the Syndicate and circulated into NanoTrasen stations in order to make crews think that if they do not have ready access to the device shown in the poster, they will likely be melted. No meltings have occurred yet, though."
+  components:
+  - type: Sprite
+    sprite: _Jamboree/Structures/Wallmounts/posters.rsi
+    state: goon_poster_keep_it_melt
+
+- type: entity
+  parent: PosterBase
+  id: PosterLegitJamboreeManta
+  name: "Manta"
+  description: "A poster made for the upcoming biopic based on the superhero 'Manta'. It's advertising heavily implies that the director was able to get an interview with the illustrious Owl, but no trailers have actually featured mentions of them."
+  components:
+  - type: Sprite
+    sprite: _Jamboree/Structures/Wallmounts/posters.rsi
+    state: goon_poster_manta
+
+- type: entity
+  parent: PosterBase
+  id: PosterContrabandJamboreeMenInRed
+  name: "Men In Red"
+  description: "A poster advertising a film made for Syndicate eyes only which goes into extreme detail on pieces of the propoganda machine the Syndicate has made. From how Nukies is actually able to air on NanoTrasen channels to lost episodes of the 'Cindy Cat Show'."
+  components:
+  - type: Sprite
+    sprite: _Jamboree/Structures/Wallmounts/posters.rsi
+    state: goon_poster_men_in_red
+
+- type: entity
+  parent: PosterBase
+  id: PosterLegitJamboreeStrikeTheEarth
+  name: "Strike the Earth"
+  description: "A poster which calls back to the days in which NanoTrasen's primary focus was on mining and ore processing. Even though NanoTrasen now has the primary focus on research and data collection, this poster was kept in production as it both presents a fantastic slogan and it is simply nostalgic for a simpler time."
+  components:
+  - type: Sprite
+    sprite: _Jamboree/Structures/Wallmounts/posters.rsi
+    state: goon_poster_mining
+
+- type: entity
+  parent: PosterBase
+  id: PosterLegitJamboreeNewYou
+  name: "New You!"
+  description: "A poster advertising the soon-to-come opportunities to join on as a Geneticist! They are guranteeing that whatever manmade horrors a geneticist makes will be within your comprehension!"
+  components:
+  - type: Sprite
+    sprite: _Jamboree/Structures/Wallmounts/posters.rsi
+    state: goon_poster_new_you
+
+- type: entity
+  parent: PosterBase
+  id: PosterContrabandJamboreePieHard
+  name: "Pie Hard"
+  description: "A poster for the movie Pie Hard, an action movie in which a clown breaks into a corporate office and evades security while attempting to pie as many people as possible. Ironically, the film's shift from being allowed on NT stations and instead being in Syndicate distribution wasn't because of it promoting severe hooliganry but instead because it, almost innately, prompted several violent discussions on if it is a Spessmas movie or not when played."
+  components:
+  - type: Sprite
+    sprite: _Jamboree/Structures/Wallmounts/posters.rsi
+    state: goon_poster_pie_hard
+
+- type: entity
+  parent: PosterBase
+  id: PosterLegitJamboreePlanetAbzu
+  name: "The Wonderful World of Planet Abzu"
+  description: "A poster advertising an upcoming nature documentary focused on the planet of Abzu, a place only recently colonized by a swathe of Anomalocarids. It is a single person production by a young Anomalocarid who is suspected to make big waves within the genre."
+  components:
+  - type: Sprite
+    sprite: _Jamboree/Structures/Wallmounts/posters.rsi
+    state: goon_poster_planet_abzu
+
+- type: entity
+  parent: PosterBase
+  id: PosterLegitJamboreeTestSubject
+  name: "The Test Subject and You"
+  description: "A poster showing a diagram of the average monkey and making several points on why the monkey is both the optimal test subject and the optimal food source. It highlights that the monkey's tail is apparenlty strong enough to be used as rope in an emergency, which a quick fact check will prove to be false."
+  components:
+  - type: Sprite
+    sprite: _Jamboree/Structures/Wallmounts/posters.rsi
+    state: goon_poster_testsubject
+
+- type: entity
+  parent: PosterBase
+  id: PosterContrabandJamboreePackSmart
+  name: "Pack Smart, Syndie!"
+  description: "A poster reminding Syndicate agents that they do indeed have access to a large selection of different pieces of technology. What those pieces of technology actually are isn't clear."
+  components:
+  - type: Sprite
+    sprite: _Jamboree/Structures/Wallmounts/posters.rsi
+    state: goon_poster_work_smart
+
+- type: entity
+  parent: PosterBase
+  id: PosterLegitJamboreeWraithbusters
+  name: "Wraith Busters"
+  description: "A poster for an action film focusing on adapting the 'Battle of New New York', one of the key battles of the Unseen War. Who're you gonna call?"
+  components:
+  - type: Sprite
+    sprite: _Jamboree/Structures/Wallmounts/posters.rsi
+    state: goon_poster_wraithbusters
+
+- type: entity
+  parent: PosterBase
+  id: PosterLegitJamboreeYouForNT
+  name: "You For NT!"
+  description: "A poster calling for you to join the NanoTrasen company aboard one of their iconic space stations. You. Specifically you. Nobody else."
+  components:
+  - type: Sprite
+    sprite: _Jamboree/Structures/Wallmounts/posters.rsi
+    state: goon_poster_you_4_nt

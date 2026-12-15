@@ -9,21 +9,26 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 -->
 
 <Document>
-  # Gingerbread
+  # Cookie
 
   <Box>
     <GuideEntityEmbed Entity="MobGingerbread" Caption=""/>
   </Box>
 
-  Gingerbreads are a species of sentient confectionary. They have sugar for blood, and can be butchered for cookies. Being made of dough, they weigh half as much as species made of flesh.
+  Cookies are a species of sentient confectionary, and can be butchered for cookies. Being made of dough, they weigh half as much as species made of flesh.
 
   ## Damage stats
 
-  Gingerbreads take 3x less fire damage than Humans, do not take Asphyxiation (though they still breathe and are uncomfortable without oxygen), Bloodloss (though again, are uncomfortable without sugar) and Cold damage (though are slowed down by cold), but take 1.5x more Blunt damage and take a lot of Heat damage from being exposed to water externally.
+  Thanks to their anomalous sugar-based biology, Cookies have butter and sugar instead of blood, and can restore blood by
+  eating candies and other sugary foods. Their organs are made of candy, and they don't need to eat or drink. They also take 30% less [color=red]Heat[/color] damage, 20% less [color=cornflowerblue]Shock[/color] damage and are immune to cold weather damage!
+  However, others might be tempted to butcher or eat their corpses for a source of delicious, sugary delight...
 
- ## Gingerbread Naming Conventions
+  Cookies take more brute damage than other species in the form of 30% more [color=orange]Blunt[/color] damage and 20% more [color=orange]Slash[/color] and [color=orange]Piercing[/color] damage, as they're more fragile and more likely to crumble.
+  They are also injured when splashed with water, taking [color=orange]Blunt[/color] damage becoming soggy and limp.
 
-  Gingerbread name conventions typically use just a singular name which often
+ ## Cookie Naming Conventions
+
+  Cookie name conventions typically use just a singular name which often
   refers to an descriptor, flavor, or type of desert.
   - [color=#449944]Acceptable:[/color] Crunch
   - [color=#449944]Acceptable:[/color] S'more
@@ -34,8 +39,11 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 
   ## Lore
 
-  The origin of the Gingerbread kind is almost entirely unknown, with it only being known they tend to make their appearance during times of wintery cheer. Whether it be magic, nanobots, or way too much cognizine, one thing
-  is for certain known about the Gingerbread people... they taste really good.
+  The origin of the Cookie-kind is almost entirely unknown, with it only being known they have strange ties to the mysterious Santa Claus.
+  Whether it be magic, nanobots, or way too much cognizine, one thing is for certain known about the Cookie people... they taste really good.
+  Their delicious taste led to many of the early societies of Cookies to be wiped out by barbaric invaders who could not resist the call of
+  their sweet tooth. Though this would lead to some Cookie societies taking on dictatorial leans, it did also lead to the Cookie population
+  able to rebuild enough to become widespread throughout the sector.
 
 
 </Document>

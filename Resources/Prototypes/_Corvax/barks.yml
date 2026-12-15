@@ -269,25 +269,25 @@
     collection: BorgSyndieBark
 
 # Durk
-- type: soundCollection
-  id: DurkBark
-  files:
-    - /Audio/_Goobstation/Voice/Barks/Durk/a.wav
-    - /Audio/_Goobstation/Voice/Barks/Durk/e.wav
-    - /Audio/_Goobstation/Voice/Barks/Durk/i.wav
-    - /Audio/_Goobstation/Voice/Barks/Durk/o.wav
-    - /Audio/_Goobstation/Voice/Barks/Durk/u.wav
-    - /Audio/_Goobstation/Voice/Barks/Durk/y.wav
+#- type: soundCollection
+#  id: DurkBark
+#  files:
+#    - /Audio/_Goobstation/Voice/Barks/Durk/a.wav
+#    - /Audio/_Goobstation/Voice/Barks/Durk/e.wav
+#    - /Audio/_Goobstation/Voice/Barks/Durk/i.wav
+#    - /Audio/_Goobstation/Voice/Barks/Durk/o.wav
+#    - /Audio/_Goobstation/Voice/Barks/Durk/u.wav
+#    - /Audio/_Goobstation/Voice/Barks/Durk/y.wav
 
-- type: bark
-  id: Durk
-  name: Durk
-  volume: 1
-  frequency: 0.9
-  minPitch: 0.9
-  maxPitch: 1.1
-  soundCollection:
-    collection: DurkBark
+#- type: bark
+#  id: Durk
+#  name: Durk
+#  volume: 1
+#  frequency: 0.9
+#  minPitch: 0.9
+#  maxPitch: 1.1
+#  soundCollection:
+#    collection: DurkBark
 
 # Aviu
 - type: soundCollection

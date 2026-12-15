@@ -18,11 +18,6 @@
   - type: Damageable
     damageContainer: Biological
     damageModifierSet: Gingerbread
-  - type: Temperature
-  - type: TemperatureDamage
-    coldDamage:
-      types:
-        Cold: 0.0 #per second, scales with temperature & other constants
   - type: LanguageKnowledge # Einstein Engines - Languages
     speaks:
     - TauCetiBasic
@@ -65,16 +60,25 @@
       - !type:HealthChange
         damage:
           types:
-            Heat: 0.3
+            Blunt: 0.1
       - !type:PopupMessage
         type: Local
         visualType: Large
         messages: [ "gingerbread-hurt-by-water-popup" ]
         probability: 0.25
+  - type: TemperatureDamage
+    heatDamageThreshold: 325
+    coldDamageThreshold: 230 #Lower than base
+    coldDamage:
+      types:
+        Cold : 0.0 #per second, scales with temperature & other constants
+    heatDamage:
+      types:
+        Heat : 0.7 # Goob edit #per second, scales with temperature & other constants
   - type: Flammable
     damage:
       types:
-        Heat: 0.5 # gingerbread don't burn very much
+        Heat: 0.7 # gingerbread don't burn very much
   - type: Fixtures
     fixtures:
       fix1:
@@ -96,6 +100,17 @@
           32:
             sprite: Mobs/Species/Human/displacement.rsi
             state: jumpsuit-female
+  - type: FlavorProfile
+    flavors:
+      - sweet
+  - type: Edible
+    requireDead: true
+  - type: SolutionContainerManager
+    solutions:
+      food:
+        reagents:
+        - ReagentId: Sugar
+          Quantity: 200
 
 
 - type: entity
