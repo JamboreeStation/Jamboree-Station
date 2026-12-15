@@ -179,7 +179,15 @@
       - id: ClothingShoesWizardSkates #GoobStation - Wizard Skates
       - id: FoodSnackLollypopWrappedMysteryEvil # Goobstation - Lollypops!
       - id: MysteryLighterBox
-      - id: GoldenPersonalAI # Goobstation
+      # QB - add nanoboy to maint loot
+      - id: NanoBoyBlockGame
+      - id: NanoBoyBlockGameBlue
+      - id: NanoBoyBlockGameRed
+      - id: NanoBoyBlockGameGreen
+      - id: NanoBoyBlockGamePurple
+      - id: NanoBoyBlockGameYellow
+      - id: NanoBoyBlockGameWhite
+      # QB end
 
 - type: entity
   name: Maint Loot Spawner
