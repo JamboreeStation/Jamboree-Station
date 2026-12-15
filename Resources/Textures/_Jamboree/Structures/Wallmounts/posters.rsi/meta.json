@@ -1,0 +1,125 @@
+{
+    "version": 1,
+    "license": "CC-BY-SA-3.0",
+    "copyright": "Posters prefixed with goon_ are from https://github.com/goonstation/goonstation, Posters prefixed with tg_ are from https://github.com/tgstation/tgstation, Posters prefixed with paradise_ are from https://github.com/ParadiseSS13/Paradise",
+    "size": {
+        "x": 32,
+        "y": 32
+  },
+  "states": [
+    {
+      "name": "tg_poster_beekind"
+    },
+    {
+      "name": "tg_poster_cybersun"
+    },
+    {
+      "name": "tg_poster_dolphin"
+    },
+    {
+      "name": "tg_poster_dream"
+    },
+    {
+      "name": "tg_poster_heart"
+    },
+    {
+      "name": "tg_poster_interdyne"
+    },
+    {
+      "name": "tg_poster_moffuchi"
+    },
+    {
+      "name": "tg_poster_ninja"
+    },
+    {
+      "name": "tg_poster_pizza"
+    },
+    {
+      "name": "tg_poster_seabiscuit"
+    },
+    {
+      "name": "tg_poster_thunderdome"
+    },
+    {
+      "name": "tg_poster_waffle"
+    },
+    {
+      "name": "tg_poster_waradmiral"
+    },
+    {
+      "name": "paradise_poster_diona"
+    },
+    {
+      "name": "paradise_poster_plasmaman"
+    },
+    {
+      "name": "paradise_poster_singuloth"
+    },
+    {
+      "name": "paradise_poster_xeeplian"
+    },
+    {
+      "name": "goon_poster_biodome"
+    },
+    {
+      "name": "goon_poster_bird_up"
+    },
+    {
+      "name": "goon_poster_capy_king"
+    },
+    {
+      "name": "goon_poster_changeriii"
+    },
+    {
+      "name": "goon_poster_clownjaws"
+    },
+    {
+      "name": "goon_poster_cluwne"
+    },
+    {
+      "name": "goon_poster_explore_the_trench"
+    },
+    {
+      "name": "goon_poster_grow_food"
+    },
+    {
+      "name": "goon_poster_honkinator"
+    },
+    {
+      "name": "goon_poster_join_4_boom"
+    },
+    {
+      "name": "goon_poster_keep_it_melt"
+    },
+    {
+      "name": "goon_poster_manta"
+    },
+    {
+      "name": "goon_poster_men_in_red"
+    },
+    {
+      "name": "goon_poster_mining"
+    },
+    {
+      "name": "goon_poster_new_you"
+    },
+    {
+      "name": "goon_poster_pie_hard"
+    },
+    {
+      "name": "goon_poster_planet_abzu"
+    },
+    {
+      "name": "goon_poster_testsubject"
+    },
+    {
+      "name": "goon_poster_work_smart"
+    },
+    {
+      "name": "goon_poster_wraithbusters"
+    },
+    {
+      "name": "goon_poster_you_4_nt"
+    }
+  ]
+}

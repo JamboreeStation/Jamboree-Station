@@ -99,6 +99,15 @@
       - PosterContrabandExoChomp
       - PosterContrabandGoobChuckler # Goobstation
       - PosterContrabandGoobRedFOSS # Goobstation
+      - PosterContrabandJamboreeSpiderClan #Jamboree, start
+      - PosterContrabandJamboreeThunderdome
+      - PosterContrabandJamboreeSinguloth
+      - PosterContrabandJamboreeHonkinator
+      - PosterContrabandJamboreeJoin4Boom
+      - PosterContrabandJamboreeKeepOrMelt
+      - PosterContrabandJamboreeMenInRed
+      - PosterContrabandJamboreePieHard
+      - PosterContrabandJamboreePackSmart #Jamboree, end
     chance: 1
 
 - type: entity
@@ -181,4 +190,30 @@
       - PosterLegitTyrone
       - PosterLegitHelio
       - PosterLegitBotanyFear
+      - PosterLegitJamboreeBeeKind #Jamboree start
+      - PosterLegitJamboreeDolphin
+      - PosterLegitJamboreeDream
+      - PosterLegitJamboreeHeart
+      - PosterLegitJamboreeMoffuchi
+      - PosterLegitJamboreePizza
+      - PosterLegitJamboreeSeaBiscuit
+      - PosterLegitJamboreeWarAdmiral
+      - PosterLegitJamboreeDiona
+      - PosterLegitJamboreePlasmaman
+      - PosterLegitJamboreeXeeplian
+      - PosterLegitJamboreeBiodome
+      - PosterLegitJamboreeBirdUp
+      - PosterLegitJamboreeCapyKing
+      - PosterLegitJamboreeChangerIII
+      - PosterLegitJamboreeClown
+      - PosterLegitJamboreeCluwne
+      - PosterLegitJamboreeExploreTheTrench
+      - PosterLegitJamboreeGrowFood
+      - PosterLegitJamboreeManta
+      - PosterLegitJamboreeStrikeTheEarth
+      - PosterLegitJamboreeNewYou
+      - PosterLegitJamboreePlanetAbzu
+      - PosterLegitJamboreeTestSubject
+      - PosterLegitJamboreeWraithbusters
+      - PosterLegitJamboreeYouForNT #Jamboree, end
     chance: 1
