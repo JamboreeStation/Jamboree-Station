@@ -187,6 +187,26 @@
 
 - type: entity
   parent: PosterBase
+  id: PosterLegitJamboreeCleanCash
+  name: "Clean Hands Save Cash"
+  description: "A poster informing the viewer that if NanoTrasen employees do not wash their hands, they will recieve a fee on their paycheck!"
+  components:
+  - type: Sprite
+    sprite: _Jamboree/Structures/Wallmounts/posters.rsi
+    state: goon_poster_clean_hands_cash
+
+- type: entity
+  parent: PosterBase
+  id: PosterLegitJamboreeCleanLives
+  name: "Clean Hands Save Lives"
+  description: "A poster informing the viewer that not washing their hands can put lives on the line, and put a fee on their paycheck!"
+  components:
+  - type: Sprite
+    sprite: _Jamboree/Structures/Wallmounts/posters.rsi
+    state: goon_poster_clean_hands_lives
+
+- type: entity
+  parent: PosterBase
   id: PosterLegitJamboreeClown
   name: "Clown the Movie"
   description: "A poster for an a documentary on the daily lives of clowns paid for and produced on behalf of Honk.Co. There is approximately 1,542 instances of product placement throughout the film's 2 hour runtime."
