@@ -49,9 +49,15 @@
   id: DeafTrait
   name: trait-deaf-name
   description: trait-deaf-disc
+  traitGear: ClothingNeckPinDeaf #Jamboree
   category: Disabilities
   blacklist:
     components:
     - BorgChassis
   components:
-    - type: Deaf
+  - type: Deaf
+  - type: LanguageSpeaker #Jamboree
+  languagesSpoken:
+    - Sign
+  languagesUnderstood:
+    - Sign

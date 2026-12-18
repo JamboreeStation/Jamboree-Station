@@ -65,7 +65,12 @@
     components:
       - BorgChassis
   components:
-    - type: Muted
+  - type: Muted
+  - type: LanguageSpeaker #Jamboree
+  languagesSpoken:
+    - Sign
+  languagesUnderstood:
+    - Sign
 
 - type: trait
   id: Paracusia

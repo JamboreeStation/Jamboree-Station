@@ -49,7 +49,7 @@ trait-monochromacy-name = Monochromacy
 trait-monochromacy-desc = You are fully colorblind, everything you perceive ranges from blacks to whites.
 
 trait-muted-name = Muted
-trait-muted-desc = You can't speak.
+trait-muted-desc = You can't speak. You do, however, know Tau-Ceti Basic Sign Language!
 
 trait-paracusia-name = Paracusia
 trait-paracusia-desc = You hear sounds that aren't really there.
