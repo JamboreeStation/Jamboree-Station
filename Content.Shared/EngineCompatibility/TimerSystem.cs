@@ -6,7 +6,7 @@ using System.Linq;
 using Robust.Shared.Collections;
 using Robust.Shared.IoC;
 
-namespace Robust.Shared.GameObjects
+namespace Content.Shared.EngineCompatibility
 {
     public sealed class TimerSystem : EntitySystem
     {
