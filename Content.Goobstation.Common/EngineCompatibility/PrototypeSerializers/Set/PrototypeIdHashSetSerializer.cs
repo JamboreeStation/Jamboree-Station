@@ -13,7 +13,7 @@ using Robust.Shared.Serialization.Markdown.Validation;
 using Robust.Shared.Serialization.Markdown.Value;
 using Robust.Shared.Serialization.TypeSerializers.Interfaces;
 
-namespace Robust.Shared.Serialization.TypeSerializers.Implementations.Custom.Prototype.Set
+namespace Content.Goobstation.Common.EngineCompatibility.PrototypeSerializers
 {
     public sealed class AbstractPrototypeIdHashSetSerializer<TPrototype> : PrototypeIdHashSetSerializer<TPrototype>
         where TPrototype : class, IPrototype, IInheritingPrototype

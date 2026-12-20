@@ -11,7 +11,7 @@ using Robust.Shared.IoC;
 using Robust.Shared.ViewVariables;
 using Timer = Robust.Shared.Timing.Timer;
 
-namespace Robust.Shared.GameObjects
+namespace Content.Shared.EngineCompatibility
 {
     [RegisterComponent, Obsolete("Use a system update loop instead")]
     public sealed partial class TimerComponent : Component

@@ -8,7 +8,7 @@ using System.Threading.Tasks;
 using Robust.Shared.IoC;
 using Timer = Robust.Shared.Timing.Timer;
 
-namespace Robust.Shared.GameObjects
+namespace Content.Shared.EngineCompatibility
 {
     [Obsolete("Use a system update loop instead")]
     public static class TimerExtensions

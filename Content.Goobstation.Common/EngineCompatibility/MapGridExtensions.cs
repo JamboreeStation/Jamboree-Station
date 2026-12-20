@@ -9,7 +9,7 @@ using Robust.Shared.Maths;
 
 using Robust.Shared.Map.Components;
 
-namespace Robust.Shared.GameObjects;
+namespace Content.Goobstation.Common.EngineCompatibility;
 
 public static class JamboreeMapGridExtensions
 {
