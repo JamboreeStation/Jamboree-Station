@@ -51,6 +51,7 @@
     coolingPower: 400
   - type: Thermoregulator
     heatCapacity: 100
+    thermalConductance: 10
   - type: ApcPowerReceiver
     powerLoad: 1200
     powerDisabled: true
