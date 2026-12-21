@@ -46,6 +46,7 @@
     - state: lid_hot
       map: [ "enum.ThermobathVisualLayers.LidHeating" ]
   - type: Thermobath
+    maxTemperature: 650
     heatingPower: 1200
     coolingPower: 400
   - type: Thermoregulator
