@@ -8,7 +8,6 @@ using Content.Shared.Chemistry.Components;
 using Content.Shared.Chemistry.EntitySystems;
 using Content.Shared.Containers.ItemSlots;
 using Content.Shared.Temperature.Components;
-using Robust.Shared.GameObjects;
 using Robust.Shared.Prototypes;
 
 namespace Content.IntegrationTests.Tests.Chemistry;
@@ -35,7 +34,7 @@ public sealed class ThermobathTest
             Assert.Multiple(() =>
             {
                 Assert.That(bath.MinTemperature, Is.EqualTo(253.15f));
-                Assert.That(bath.MaxTemperature, Is.EqualTo(573.15f));
+                Assert.That(bath.MaxTemperature, Is.EqualTo(650f));
                 Assert.That(bath.HeatingPower, Is.EqualTo(1200f));
                 Assert.That(bath.CoolingPower, Is.EqualTo(400f));
                 Assert.That(regulator.HeatCapacity, Is.EqualTo(100f));
@@ -53,7 +52,7 @@ public sealed class ThermobathTest
             system.SetSetpoint(uid, float.MinValue);
             Assert.That(bath.Setpoint, Is.EqualTo(253.15f));
             entMan.EventBus.RaiseLocalEvent(uid, new ThermobathSetpointChangedMessage(float.MaxValue));
-            Assert.That(bath.Setpoint, Is.EqualTo(573.15f));
+            Assert.That(bath.Setpoint, Is.EqualTo(650f));
 
             system.SetMode(uid, ThermobathMode.Cooling);
             system.SetMode(uid, (ThermobathMode) byte.MaxValue);
