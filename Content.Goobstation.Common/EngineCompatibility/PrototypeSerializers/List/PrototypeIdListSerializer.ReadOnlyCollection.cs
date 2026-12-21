@@ -11,7 +11,7 @@ using Robust.Shared.Serialization.Markdown.Sequence;
 using Robust.Shared.Serialization.Markdown.Validation;
 using Robust.Shared.Serialization.TypeSerializers.Interfaces;
 
-namespace Robust.Shared.Serialization.TypeSerializers.Implementations.Custom.Prototype.List
+namespace Content.Goobstation.Common.EngineCompatibility.PrototypeSerializers
 {
     public partial class PrototypeIdListSerializer<T> :
         ITypeValidator<IReadOnlyCollection<string>, SequenceDataNode>

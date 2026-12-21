@@ -1,3 +1,4 @@
+﻿using Robust.Shared.Serialization;
 // SPDX-FileCopyrightText: 2019 Space Station 14 Contributors
 // SPDX-License-Identifier: MIT
 // Adapted from RobustToolbox 56eda3ea92913e60c27aa029ba7877c8559dfe9d.
@@ -16,7 +17,7 @@ using Robust.Shared.Serialization.Markdown.Value;
 using Robust.Shared.Serialization.TypeSerializers.Interfaces;
 using Robust.Shared.Utility;
 
-namespace Robust.Shared.Serialization.TypeSerializers.Implementations.Custom.Prototype
+namespace Content.Goobstation.Common.EngineCompatibility.PrototypeSerializers
 {
     [TypeSerializer]
     public sealed class PrototypeFlagsTypeSerializer<T> :
@@ -109,3 +110,4 @@ namespace Robust.Shared.Serialization.TypeSerializers.Implementations.Custom.Pro
         }
     }
 }
+
