@@ -2651,3 +2651,10 @@ Entries:
   id: 208
   time: '2026-12-21T17:11:21.0000000+00:00'
   url: https://github.com/JamboreeStation/Jamboree-Station/pull/421
+- author: PureBreadBagel
+  changes:
+  - type: Tweak
+    message: RbT Engine changed from 293.0.6 -> v293.0.7 to fix yet another DDOS attack..
+  id: 209
+  time: '2026-12-21T18:38:39.0000000+00:00'
+  url: https://github.com/JamboreeStation/Jamboree-Station/pull/422
