@@ -38,6 +38,7 @@ public sealed class ThermobathTest
                 Assert.That(bath.HeatingPower, Is.EqualTo(1200f));
                 Assert.That(bath.CoolingPower, Is.EqualTo(400f));
                 Assert.That(regulator.HeatCapacity, Is.EqualTo(100f));
+                Assert.That(regulator.ThermalConductance, Is.EqualTo(10f));
                 Assert.That(receiver.PowerDisabled, Is.True);
                 Assert.That(server.System<ItemSlotsSystem>().TryGetSlot(uid, "beakerSlot", out _), Is.True);
             });
