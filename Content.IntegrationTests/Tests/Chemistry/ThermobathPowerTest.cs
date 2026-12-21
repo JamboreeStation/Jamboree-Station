@@ -17,7 +17,6 @@ using Robust.Client.UserInterface.Controls;
 using Robust.Shared.GameObjects;
 using Robust.Shared.Map;
 using Robust.Shared.Physics.Components;
-using Content.Server.Atmos.Components;
 
 namespace Content.IntegrationTests.Tests.Chemistry;
 
@@ -77,7 +76,6 @@ public sealed class ThermobathPowerTest : InteractionTest
         var initialTemperature = 0f;
         await Server.WaitAssertion(() =>
         {
-            SEntMan.RemoveComponent<AtmosExposedComponent>(ToServer(beaker));
             Assert.That(solutions.TryGetSolution(ToServer(beaker), "beaker", out var solutionEnt, out solution), Is.True);
             Assert.That(solutions.TryAddReagent(solutionEnt.Value, "Water", FixedPoint2.New(10)), Is.True);
             initialTemperature = Comp<ThermoregulatorComponent>().Temperature;

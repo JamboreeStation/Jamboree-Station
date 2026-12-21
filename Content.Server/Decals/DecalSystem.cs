@@ -97,26 +97,6 @@ namespace Content.Server.Decals
             }
         }
 
-        // Grid-offset correction adapted from Starlight PR #6425 by CrazyPhantom779.
-        // https://github.com/ss14Starlight/space-station-14/pull/6425
-        // MIT License (for the imported changes):
-        // Copyright (c) 2017-2026 Space Wizards Federation
-        // Copyright (c) 2024-2026 Starlight
-        // Permission is hereby granted, free of charge, to any person obtaining a copy
-        // of this software and associated documentation files (the "Software"), to deal
-        // in the Software without restriction, including without limitation the rights
-        // to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-        // copies of the Software, and to permit persons to whom the Software is
-        // furnished to do so, subject to the following conditions:
-        // The above copyright notice and this permission notice shall be included in all
-        // copies or substantial portions of the Software.
-        // THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-        // IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-        // FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-        // AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-        // LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-        // OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-        // SOFTWARE.
         private void OnGridSplit(ref PostGridSplitEvent ev)
         {
             if (!TryComp(ev.OldGrid, out DecalGridComponent? oldComp))
@@ -125,41 +105,34 @@ namespace Content.Server.Decals
             if (!TryComp(ev.Grid, out DecalGridComponent? newComp))
                 return;
 
-            var newGridComp = Comp<MapGridComponent>(ev.Grid);
-            var refWorld = _mapSystem.GridTileToWorld(ev.Grid, newGridComp, Vector2i.Zero);
-            var tileOffset = (Vector2) _mapSystem.TileIndicesFor(ev.OldGrid, Comp<MapGridComponent>(ev.OldGrid), refWorld);
-            var enumerator = _mapSystem.GetAllTilesEnumerator(ev.Grid, newGridComp);
+            // Transfer decals over to the new grid.
+            var enumerator = _mapSystem.GetAllTilesEnumerator(ev.Grid, Comp<MapGridComponent>(ev.Grid));
+
             var oldChunkCollection = oldComp.ChunkCollection.ChunkCollection;
             var chunkCollection = newComp.ChunkCollection.ChunkCollection;
 
             while (enumerator.MoveNext(out var tile))
             {
                 var tilePos = (Vector2) tile.Value.GridIndices;
-                var oldTilePos = tilePos + tileOffset;
-                var oldChunkIndices = GetChunkIndices(oldTilePos);
+                var chunkIndices = GetChunkIndices(tilePos);
 
-                if (!oldChunkCollection.TryGetValue(oldChunkIndices, out var oldChunk))
+                if (!oldChunkCollection.TryGetValue(chunkIndices, out var oldChunk))
                     continue;
 
+                var bounds = new Box2(tilePos - _boundsMinExpansion, tilePos + _boundsMaxExpansion);
                 var toRemove = new RemQueue<uint>();
+
                 foreach (var (oldDecalId, decal) in oldChunk.Decals)
                 {
-                    // Match OnTileChanged's tile ownership rule, including negative coordinates.
-                    if (new Vector2(MathF.Floor(decal.Coordinates.X), MathF.Floor(decal.Coordinates.Y)) != oldTilePos)
+                    if (!bounds.Contains(decal.Coordinates))
                         continue;
 
-                    var newDecal = decal.WithCoordinates(decal.Coordinates - tileOffset);
-                    var newChunkIndices = GetChunkIndices(newDecal.Coordinates);
                     var newDecalId = newComp.ChunkCollection.NextDecalId++;
-                    var newChunk = chunkCollection.GetOrNew(newChunkIndices);
-                    newChunk.Decals[newDecalId] = newDecal;
-                    newComp.DecalIndex[newDecalId] = newChunkIndices;
-                    DirtyChunk(ev.Grid, newChunkIndices, newChunk);
+                    var newChunk = chunkCollection.GetOrNew(chunkIndices);
+                    newChunk.Decals[newDecalId] = decal;
+                    newComp.DecalIndex[newDecalId] = chunkIndices;
                     toRemove.Add(oldDecalId);
                 }
-
-                if (!(toRemove.List?.Count > 0))
-                    continue;
 
                 foreach (var oldDecalId in toRemove)
                 {
@@ -167,9 +140,13 @@ namespace Content.Server.Decals
                     oldComp.DecalIndex.Remove(oldDecalId);
                 }
 
-                DirtyChunk(ev.OldGrid, oldChunkIndices, oldChunk);
+                DirtyChunk(ev.Grid, chunkIndices, chunkCollection.GetOrNew(chunkIndices));
+
                 if (oldChunk.Decals.Count == 0)
-                    oldChunkCollection.Remove(oldChunkIndices);
+                    oldChunkCollection.Remove(chunkIndices);
+
+                if (toRemove.List?.Count > 0)
+                    DirtyChunk(ev.OldGrid, chunkIndices, oldChunk);
             }
         }
 

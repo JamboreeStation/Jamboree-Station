@@ -75,10 +75,6 @@ public sealed partial class CableSystem : EntitySystem
 
         // This entity should not be un-anchorable. But this can happen if the grid-tile is deleted (RCD, explosion,
         // etc). In that case: behave as if the cable had been cut.
-        // Wolfgate #816: defer cutting if the cable may be reanchoring.
-        if (WGDeferCut(uid, args.Transform))
-            return;
-
         Spawn(cable.CableDroppedOnCutPrototype, Transform(uid).Coordinates);
         QueueDel(uid);
     }

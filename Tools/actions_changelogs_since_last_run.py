@@ -33,7 +33,6 @@ DISCORD_WEBHOOK_URL = os.environ.get("DISCORD_WEBHOOK_URL")
 DISCORD_MAX_RETRIES = 10
 
 CHANGELOG_FILE = "Resources/Changelog/JamboreeChangelog.yml"
-PUBLISHED_TAG = "changelog-published"
 
 TYPES_TO_EMOJI = {"Fix": "🐛", "Add": "🆕", "Remove": "❌", "Tweak": "⚒️"}
 
