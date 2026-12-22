@@ -16,11 +16,11 @@ SPDX-License-Identifier: AGPL-3.0-or-later
   </Box>
 
   <Box>
+    <GuideEntityEmbed Entity="MobGingerbread" Caption="Cookie"/>
     <GuideEntityEmbed Entity="MobDiona" Caption="Diona"/>
     <GuideEntityEmbed Entity="MobDwarf" Caption="Dwarf"/>
     <GuideEntityEmbed Entity="MobFelinid" Caption="Felinid"/>
     <GuideEntityEmbed Entity="MobFeroxi" Caption="Feroxi"/>
-    <GuideEntityEmbed Entity="MobGingerbread" Caption="Gingerbread"/>
   </Box>
 
   <Box>
