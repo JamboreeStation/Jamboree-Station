@@ -165,8 +165,7 @@
     storedSprite:
       sprite: Objects/Tools/wrench.rsi
       state: storage
-    shape:
-    - 0,0,1,1
+    size: Small #Jamboree
   - type: MeleeWeapon
     animationRotation: 225 # WWDP
     wideAnimationRotation: 135
