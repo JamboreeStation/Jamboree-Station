@@ -34,7 +34,6 @@
   coefficients:
     Blunt: 0.75
     Slash: 0.75
-    Piercing: 0.9
     Cold: 0.85
     Heat: 1.2
   ignoreArmorPierceFlags: All
