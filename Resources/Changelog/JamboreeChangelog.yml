@@ -2527,3 +2527,134 @@ Entries:
       message: New guidebook entry "NTSL Scripting" with example scripts.
   id: 198
   time: '2026-11-24T17:11:39.0000000+00:00'
+- author: Bibble-B
+  changes:
+  - type: Add
+    message: Plasmamen now have several new markings on top of almost all envirohelms receiving a sprite
+      update! Go ahead and make a plasmaman character now!
+  - type: Add
+    message: 'Added two new lobby arts: Borg''s Funniest Videos by Bibble and Fentanyl Failure by justasillyfella'
+  - type: Tweak
+    message: Multiple loadout items have been grouped up now. Be sure to look out as there are some cool
+      things out there!
+  - type: Tweak
+    message: Assistants will now default to the Recruit Jumpsuit, as to indicate who is a new player!
+  - type: Fix
+    message: Fixed several typos!
+  - type: Fix
+    message: Arachnids can no longer have face paint, as they keep getting it in their eyes!
+  - type: Remove
+    message: The Drip tab of the loadout menu has now been removed. All items from said menu can be found
+      in the trinkets tab!
+  - type: Remove
+    message: Multiple lobby arts have been disabled. These mainly include ones with self-inserts from
+      Goobstation!
+  id: 199
+  time: '2026-12-03T10:05:02.0000000+00:00'
+  url: https://github.com/JamboreeStation/Jamboree-Station/pull/412
+- author: PureBreadBagel
+  changes:
+  - type: Fix
+    message: Boxer now appears in the job selection menu.
+  - type: Tweak
+    message: Lobby news now displays a Jamboree announcement instead of inherited Goobstation news.
+  id: 200
+  time: '2026-12-05T22:44:50.0000000+00:00'
+  url: https://github.com/JamboreeStation/Jamboree-Station/pull/413
+- author: Bibble-B
+  changes:
+  - type: Fix
+    message: Fixed the guidebook menu to not have shadowkin twice and reinclude Felinids!
+  - type: Fix
+    message: Fixed humans being able to wear 8 pairs of underwear!
+  id: 201
+  time: '2026-12-05T23:41:45.0000000+00:00'
+  url: https://github.com/JamboreeStation/Jamboree-Station/pull/414
+- author: Nao-Nauno
+  changes:
+  - type: Fix
+    message: In certain cases where the text was modified or text was added to a message in the live NTSLs,
+      the language/accent modifiers were not applied to the end text. With the use of accent(), they are
+      now properly altered.
+  id: 202
+  time: '2026-12-06T09:36:30.0000000+00:00'
+  url: https://github.com/JamboreeStation/Jamboree-Station/pull/411
+- author: Bibble-B
+  changes:
+  - type: Tweak
+    message: Yowie's body hair now changes with their hair color!
+  - type: Fix
+    message: Shoukou has chairs!
+  id: 203
+  time: '2026-12-06T10:31:39.0000000+00:00'
+  url: https://github.com/JamboreeStation/Jamboree-Station/pull/415
+- author: Nao-Nauno
+  changes:
+  - type: Tweak
+    message: replaced the NTSL example script for the magic ball to be a nine ball choice instead.
+  id: 204
+  time: '2026-12-10T09:08:39.0000000+00:00'
+  url: https://github.com/JamboreeStation/Jamboree-Station/pull/416
+- author: Bibble-B
+  changes:
+  - type: Add
+    message: Allulalo have arrived to the Jamboree sector! You should definitely down 8 bottles of water
+      with them!
+  - type: Add
+    message: Boxers can now Wrestle one another, or anyone wearing a championship belt! GET IN THE RING!!!
+  - type: Add
+    message: Yinji, the hit game, has come to the Good Clean Fun machines!
+  - type: Remove
+    message: Shadowkin and Avali hiveminds have been disabled!
+  - type: Tweak
+    message: Avali now spawn round start with a tin of meat in their survival box!
+  - type: Tweak
+    message: The luchador masks are now in the Theatredrobe!
+  - type: Tweak
+    message: The New York and Cheese accents have been tweaked. No longer are you cheesed to meet someone...
+  id: 205
+  time: '2026-12-10T09:19:15.0000000+00:00'
+  url: https://github.com/JamboreeStation/Jamboree-Station/pull/417
+- author: rebe83, seerofthenight (Quantum Blue)
+  changes:
+  - type: Add
+    message: Nanoboy block game! can be found in maints lockers, the good clean fun vendor, or purchased
+      at cargo!
+  id: 206
+  time: '2026-12-12T22:11:49.0000000+00:00'
+  url: https://github.com/JamboreeStation/Jamboree-Station/pull/418
+- author: Bibble-B
+  changes:
+  - type: Add
+    message: Added 37 new posters! See if you can find them all!
+  - type: Remove
+    message: Removed some of the straggler pieces of Goob content!
+  - type: Tweak
+    message: Gingerbread have been changed into being just "Cookies" now, as to let them have more flexability!
+  - type: Tweak
+    message: Gingerbread have now had their stats changed drastically! If you're interested, check out
+      the guidebook for more information!
+  id: 207
+  time: '2026-12-15T02:48:42.0000000+00:00'
+  url: https://github.com/JamboreeStation/Jamboree-Station/pull/419
+- author: PureBreadBagel
+  changes:
+  - type: Fix
+    message: A grid being split no longer annihilates all wires and displaces decals.
+  - type: Tweak
+    message: Thermobaths can go up to 650K
+  - type: Fix
+    message: Reduced atmospheric temperature transfer efficiency for beakers. Meaning they can  no longer
+      be cooled down faster than a thermobath can supply heat.
+  - type: Fix
+    message: If you see this on discord, it means I managed to get the changelog bot working.
+  id: 208
+  time: '2026-12-21T17:11:21.0000000+00:00'
+  url: https://github.com/JamboreeStation/Jamboree-Station/pull/421
+- author: PureBreadBagel
+  changes:
+  - type: Tweak
+    message: RbT Engine changed from 293.0.6 -> v293.0.7 to fix yet another DDOS attack..
+  id: 209
+  time: '2026-12-21T18:38:39.0000000+00:00'
+  url: https://github.com/JamboreeStation/Jamboree-Station/pull/422

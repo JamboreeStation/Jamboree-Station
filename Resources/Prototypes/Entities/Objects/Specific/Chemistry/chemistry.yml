@@ -8,6 +8,7 @@
   - type: AtmosExposed
   - type: Temperature
     solution: beaker
+    atmosTemperatureTransferEfficiency: 0.005
   - type: Tag
     tags:
     - GlassBeaker
@@ -128,6 +129,7 @@
   - type: AtmosExposed
   - type: Temperature
     solution: beaker
+    atmosTemperatureTransferEfficiency: 0.005
   - type: Tag
     tags:
     - GlassBeaker
