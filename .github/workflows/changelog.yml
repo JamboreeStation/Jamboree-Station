@@ -9,70 +9,79 @@
 # From https://github.com/DeltaV-Station/Delta-v/
 name: PR Changelogs
 on:
-  pull_request_target:
-    types: [closed]
+  push:
+    branches: [master]
+    paths-ignore:
+      - 'Resources/Changelog/JamboreeChangelog.yml'
+  schedule:
+    - cron: '43 * * * *'
+  workflow_dispatch:
+    inputs:
+      pr_number:
+        description: Optional merged PR number (blank scans for all missing entries)
+        required: false
+        type: string
 
-env:
-  GITHUB_TOKEN: ${{ secrets.BOT_TOKEN }}
-  CHANGELOG_DIR: ${{ vars.CHANGELOG_DIR }}
-  PR_NUMBER: ${{ github.event.number }}
+concurrency:
+  group: jamboree-changelog-master
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  pull-requests: read
 
 jobs:
   changelog:
+    if: github.repository == 'JamboreeStation/Jamboree-Station' && github.ref == 'refs/heads/master'
     runs-on: ubuntu-latest
-    if: github.event.pull_request.merged == true
-    permissions:
-      contents: write
+    timeout-minutes: 15
     steps:
-      - name: Checkout Master
-        uses: actions/checkout@v3
+      - name: Checkout trusted master
+        uses: actions/checkout@v4.2.2
         with:
-          token: ${{ secrets.BOT_TOKEN }}
-          ref: "${{ vars.CHANGELOG_BRANCH }}"
+          ref: master
+          token: ${{ secrets.BOT_TOKEN || github.token }}
 
-      - name: Setup Git
-        run: |
-          git config --global user.name "${{ vars.CHANGELOG_USER }}"
-          git config --global user.email "${{ vars.CHANGELOG_EMAIL }}"
-        shell: bash
-
-      - name: Setup Node
-        uses: actions/setup-node@v3
+      - name: Setup Python
+        uses: actions/setup-python@v5
         with:
-          node-version: 18.x
+          python-version: '3.12'
 
-      - name: Install Dependencies
-        run: |
-          cd "Tools/changelog"
-          npm install
+      - name: Install dependencies
+        run: python -m pip install PyYAML==6.0.3
+
+      - name: Test changelog generator
+        run: python -m unittest discover -s Tools/changelog -p 'test_sync_changelog.py'
+
+      - name: Generate and commit changelog
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          PR_NUMBER: ${{ inputs.pr_number }}
+          CHANGELOG_USER: ${{ vars.CHANGELOG_USER }}
+          CHANGELOG_EMAIL: ${{ vars.CHANGELOG_EMAIL }}
         shell: bash
-        continue-on-error: true
-
-      - name: Generate and Commit Changelog
         run: |
-          for attempt in 1 2 3 4 5 6 7 8 9 10; do
-            git fetch origin "${{ vars.CHANGELOG_BRANCH }}"
-            git reset --hard "origin/${{ vars.CHANGELOG_BRANCH }}"
-
-            (cd "Tools/changelog" && node changelog.js)
-
-            if git diff --quiet -- "$CHANGELOG_DIR"; then
-              echo "No changelog changes to commit"
+          set -euo pipefail
+          git config user.name "${CHANGELOG_USER:-github-actions[bot]}"
+          git config user.email "${CHANGELOG_EMAIL:-41898282+github-actions[bot]@users.noreply.github.com}"
+          args=()
+          if [[ -n "$PR_NUMBER" ]]; then
+            args+=(--pr "$PR_NUMBER")
+          fi
+          for attempt in 1 2 3; do
+            git fetch --no-tags origin +refs/heads/master:refs/remotes/origin/master
+            git reset --hard refs/remotes/origin/master
+            python Tools/changelog/sync_changelog.py "${args[@]}"
+            if git diff --quiet -- Resources/Changelog/JamboreeChangelog.yml; then
+              echo 'No missing changelog entries'
               exit 0
             fi
-
-            git add "$CHANGELOG_DIR"
-            git commit -m "${{ vars.CHANGELOG_MESSAGE }} (#${{ env.PR_NUMBER }})"
-
-            if git push origin "HEAD:${{ vars.CHANGELOG_BRANCH }}"; then
+            git add -- Resources/Changelog/JamboreeChangelog.yml
+            git commit -m 'Update Jamboree changelog'
+            if git push origin HEAD:refs/heads/master; then
               exit 0
             fi
-
-            echo "Push failed (attempt $attempt), retrying"
-            sleep $((RANDOM % 10 + attempt * 3))
+            sleep "$((attempt * 5))"
           done
-
-          echo "Failed to push changelog after 10 attempts"
+          echo 'Unable to push changelog; check bot permissions and branch rules.' >&2
           exit 1
-        shell: bash
-        continue-on-error: true

@@ -14,3 +14,27 @@ precedence = "closest"
 SPDX-FileCopyrightText = "2026 Jamboree Station Contributors"
 SPDX-License-Identifier = "AGPL-3.0-or-later"
 SPDX-FileComment = "Licenses the audit report compilation, not the works or license grants described by it."
+
+# Starlight grid split decal fix
+[[annotations]]
+path = ["Content.Server/Decals/DecalSystem.cs"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = [
+    "2017-2026 Space Wizards Federation",
+    "2024-2026 Starlight"
+]
+SPDX-License-Identifier = "MIT"
+SPDX-FileContributor = "CrazyPhantom779"
+SPDX-FileComment = "Imported fix: https://github.com/ss14Starlight/space-station-14/pull/6425"
+
+# Wolfgate cable reanchoring fix
+[[annotations]]
+path = [
+    "Content.Server/Power/EntitySystems/CableSystem.cs",
+    "Content.Server/Power/EntitySystems/CableSystem.ReAnchor.cs"
+]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Wolfgate Contributors"
+SPDX-License-Identifier = "AGPL-3.0-only"
+SPDX-FileContributor = "ImogenOC"
+SPDX-FileComment = "Imported fix: https://github.com/VanguardControl/Wolfgate/pull/816"
