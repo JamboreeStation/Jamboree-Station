@@ -10,3 +10,12 @@
   components:
   - type: Sprite
     sprite: _Jamboree/Clothing/Neck/Pins/ACO.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingNeckPinDeaf
+  name: deaf pin
+  description: A pin depicting an ear crossed out, indicating it's wearer is deaf.
+  components:
+  - type: Sprite
+    sprite: _Jamboree/Clothing/Neck/Pins/deaf.rsi

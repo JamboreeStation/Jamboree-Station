@@ -163,13 +163,14 @@
     CartridgeDermaline: 6
     CartridgeAtropine: 6
     VehicleWheelchairFolded: 3
-    FoodSnackLollypopWrappedMystery: 10
-    FoodSnackLollypopWrappedTricordrazine: 8
+    ClothingNeckPinDeaf: 3 #Jamboree
+    FoodSnackLollypopWrappedMystery: 4 #Jamboree
+    FoodSnackLollypopWrappedTricordrazine: 4 #Jamboree
     NitrousOxideTankFilled: 2
   emaggedInventory:
     SyringeMicroplastics: 2 #Technically a medicine
-    FoodSnackLollypopWrappedLexorin: 3
-    FoodSnackLollypopWrappedMysteryEvil: 5 # Goobstation - end
+    FoodSnackLollypopWrappedLexorin: 1
+    FoodSnackLollypopWrappedMysteryEvil: 3 # Goobstation - end
   contrabandInventory:
     PillCanisterRandom: 3
     PillSpaceDrugs: 3
