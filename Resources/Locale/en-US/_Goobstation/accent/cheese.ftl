@@ -38,7 +38,7 @@ accent-cheese-words-13 = blue
 accent-cheese-words-replace-13 = bleu
 
 accent-cheese-words-14 = hi
-accent-cheese-words-replace-14 = uhm, cheesed to meet you?
+accent-cheese-words-replace-14 = highmoor
 
 accent-cheese-words-15 = goodbye
 accent-cheese-words-replace-15 = gouda-bye
