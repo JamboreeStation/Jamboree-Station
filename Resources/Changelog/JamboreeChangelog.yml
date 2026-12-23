@@ -2658,3 +2658,16 @@ Entries:
   id: 209
   time: '2026-12-21T18:38:39.0000000+00:00'
   url: https://github.com/JamboreeStation/Jamboree-Station/pull/422
+- author: Bibble-B
+  changes:
+  - type: Add
+    message: Added deaf pins! They can be found in NanoMed vending machines and on your person if you
+      choose the deaf trait!
+  - type: Tweak
+    message: Rodentia are no longer 'cheesed to meet you'. (Changed the Hi in their accent to reflect
+      a type of cheese.)
+  - type: Fix
+    message: Crowbars and Wrenches are now 1 by 2 instead of their 2 by 2 sizes! Rejoice Engineers! REJOICE!!!
+  id: 210
+  time: '2026-12-23T06:52:28.0000000+00:00'
+  url: https://github.com/JamboreeStation/Jamboree-Station/pull/423
