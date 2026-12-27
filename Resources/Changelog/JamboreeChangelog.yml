@@ -2671,3 +2671,10 @@ Entries:
   id: 210
   time: '2026-12-23T06:52:28.0000000+00:00'
   url: https://github.com/JamboreeStation/Jamboree-Station/pull/423
+- author: Bibble-B
+  changes:
+  - type: Fix
+    message: AME Flatpacks have been properly added to Train!
+  id: 211
+  time: '2026-12-27T01:31:54.0000000+00:00'
+  url: https://github.com/JamboreeStation/Jamboree-Station/pull/426
