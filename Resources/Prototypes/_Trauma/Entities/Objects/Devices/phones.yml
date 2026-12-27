@@ -199,6 +199,17 @@
   - type: RotaryPhone
     category: Service
 
+- type: entity #Jamboree
+  parent: RotaryPhone
+  suffix: Central Command
+  categories: [ HideSpawnMenu ]
+  id: RotaryPhoneCentComm
+  components:
+  - type: RotaryPhone
+    category: Command
+    name: Central Command
+    phoneNumber: 001
+
 # Stands
 
 - type: entity
@@ -271,12 +282,12 @@
       phone:
       - RotaryPhoneScience
 
-- type: entity
+- type: entity #Jamboree
   parent: RotaryPhoneStand
-  suffix: Service
-  id: RotaryPhoneStandService
+  suffix: Central Command
+  id: RotaryPhoneStandCentComm
   components:
   - type: ContainerFill
     containers:
       phone:
-      - RotaryPhoneService
+      - RotaryPhoneCentComm
