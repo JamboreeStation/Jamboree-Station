@@ -254,7 +254,7 @@ WarpPointBridge: null
 WarpPointEngineering: null
 WarpPointLogistics: null
 WarpPointSecurity: null
-AirlockFreezerServiceLocked: null
+#AirlockFreezerServiceLocked: null
 AntiPsychicKnife: null
 Autoclave: null
 BookIanDossier: null
